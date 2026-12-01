@@ -1,26 +1,26 @@
 {
-  "total_records": 1058,
+  "total_records": 1059,
   "by_tier": {
-    "hoch": 693,
-    "mittel": 275,
+    "hoch": 692,
+    "mittel": 277,
     "niedrig": 90
   },
-  "avg_completeness": 0.809,
-  "records_missing_image": 899,
+  "avg_completeness": 0.808,
+  "records_missing_image": 893,
   "records_with_conflicts": 55,
-  "records_single_source": 1002,
+  "records_single_source": 1003,
   "by_entity_type": {
     "camera": {
-      "total_records": 377,
+      "total_records": 378,
       "by_tier": {
-        "hoch": 12,
-        "mittel": 275,
+        "hoch": 11,
+        "mittel": 277,
         "niedrig": 90
       },
-      "avg_completeness": 0.464,
-      "records_missing_image": 221,
+      "avg_completeness": 0.463,
+      "records_missing_image": 222,
       "records_with_conflicts": 23,
-      "records_single_source": 353
+      "records_single_source": 354
     },
     "lens": {
       "total_records": 681,
@@ -30,7 +30,7 @@
         "niedrig": 0
       },
       "avg_completeness": 0.999,
-      "records_missing_image": 678,
+      "records_missing_image": 671,
       "records_with_conflicts": 32,
       "records_single_source": 649
     }

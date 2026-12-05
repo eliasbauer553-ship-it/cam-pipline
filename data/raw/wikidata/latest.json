@@ -1,7 +1,7 @@
 {
   "source": "wikidata",
-  "fetched_at": "2026-12-04T04-25-11Z",
-  "record_count": 285,
+  "fetched_at": "2026-12-05T12-03-59Z",
+  "record_count": 292,
   "records": [
     {
       "_source": "wikidata",
@@ -3021,6 +3021,76 @@
       "qid": "Q141978582",
       "label_raw": "Rally Camera",
       "manufacturer_raw": "Logitech for Business",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q142382893",
+      "label_raw": "Leica II",
+      "manufacturer_raw": "Leica Camera",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Leica-II-Camera-1932%20cropped.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q142383000",
+      "label_raw": "Kodak Retina 117",
+      "manufacturer_raw": "Kodak",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q142383264",
+      "label_raw": "Zeiss Ikon, Ikonta C 520/2",
+      "manufacturer_raw": "Zeiss Ikon",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q142383289",
+      "label_raw": "Ihagee Exakta VP",
+      "manufacturer_raw": "Ihagee",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q142383325",
+      "label_raw": "Ensign Cameo",
+      "manufacturer_raw": "Houghton-Butcher Manufacturing Co.",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q142383378",
+      "label_raw": "Reflex Korelle B",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q142383407",
+      "label_raw": "Ensign Auto-Range 220",
+      "manufacturer_raw": "Houghton-Butcher Manufacturing Co.",
       "image_url": null,
       "release_date": null,
       "mount_raw": null,

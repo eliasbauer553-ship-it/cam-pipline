@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-06T12:08:47Z",
+  "generated_at": "2026-12-07T13:44:05Z",
   "pipeline_version": "1.1",
   "entity_type": "camera",
   "quality_report": {
     "total_records": 428,
     "by_tier": {
-      "hoch": 21,
-      "mittel": 269,
+      "hoch": 11,
+      "mittel": 279,
       "niedrig": 138
     },
     "avg_completeness": 0.444,
@@ -366,7 +366,7 @@
       ]
     },
     {
-      "id": "grp_01095",
+      "id": "grp_01079",
       "brand": "Bae Systems",
       "model": "AN/PAS-13",
       "canonical_name": "Bae Systems AN/PAS-13",
@@ -390,7 +390,7 @@
       ]
     },
     {
-      "id": "grp_01096",
+      "id": "grp_01080",
       "brand": "Bae Systems",
       "model": "AN/PAS-36",
       "canonical_name": "Bae Systems AN/PAS-36",
@@ -803,7 +803,7 @@
       ]
     },
     {
-      "id": "grp_01084",
+      "id": "grp_01103",
       "brand": "Bushnell Corporation",
       "model": "BUSHNELL BS368",
       "canonical_name": "Bushnell Corporation BUSHNELL BS368",
@@ -1087,18 +1087,19 @@
       "sensor_height_mm": 20.1,
       "resolution_w": null,
       "resolution_h": null,
-      "image_url": null,
-      "image_license_hint": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Canon_EF_100mm_f2.8L_Macro_IS_USM_switches_horizontal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "image_license_hint": "CC BY-SA 3.0",
       "release_date": "2013-01-01",
       "sources": [
         "camera_sensor_db",
-        "internet_archive"
+        "internet_archive",
+        "wikimedia_commons"
       ],
       "match_confidence": 100.0,
-      "completeness_score": 0.6,
+      "completeness_score": 0.7,
       "quality_tier": "mittel",
       "quality_flags": [
-        "kein_bild",
+        "bild_via_wikimedia_fallback",
         "datum_via_internet_archive_fallback",
         "nur_eine_quelle"
       ]
@@ -1113,17 +1114,18 @@
       "sensor_height_mm": 12.5,
       "resolution_w": null,
       "resolution_h": null,
-      "image_url": null,
-      "image_license_hint": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Village_de_Lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "image_license_hint": "CC BY-SA 4.0",
       "release_date": null,
       "sources": [
-        "camera_sensor_db"
+        "camera_sensor_db",
+        "wikimedia_commons"
       ],
       "match_confidence": 100.0,
-      "completeness_score": 0.5,
+      "completeness_score": 0.6,
       "quality_tier": "mittel",
       "quality_flags": [
-        "kein_bild",
+        "bild_via_wikimedia_fallback",
         "nur_eine_quelle"
       ]
     },
@@ -1137,18 +1139,19 @@
       "sensor_height_mm": 12.7,
       "resolution_w": null,
       "resolution_h": null,
-      "image_url": null,
-      "image_license_hint": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/EOS70D_18-135STM_flash.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "image_license_hint": "CC BY-SA 3.0",
       "release_date": "2013-10-24",
       "sources": [
         "camera_sensor_db",
-        "internet_archive"
+        "internet_archive",
+        "wikimedia_commons"
       ],
       "match_confidence": 100.0,
-      "completeness_score": 0.6,
+      "completeness_score": 0.7,
       "quality_tier": "mittel",
       "quality_flags": [
-        "kein_bild",
+        "bild_via_wikimedia_fallback",
         "datum_via_internet_archive_fallback",
         "nur_eine_quelle"
       ]
@@ -1163,18 +1166,19 @@
       "sensor_height_mm": 12.5,
       "resolution_w": null,
       "resolution_h": null,
-      "image_url": null,
-      "image_license_hint": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Canon_EOS_7D_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "image_license_hint": "CC BY-SA 3.0",
       "release_date": "2009-10-19",
       "sources": [
         "camera_sensor_db",
-        "internet_archive"
+        "internet_archive",
+        "wikimedia_commons"
       ],
       "match_confidence": 100.0,
-      "completeness_score": 0.6,
+      "completeness_score": 0.7,
       "quality_tier": "mittel",
       "quality_flags": [
-        "kein_bild",
+        "bild_via_wikimedia_fallback",
         "datum_via_internet_archive_fallback",
         "nur_eine_quelle"
       ]
@@ -1189,18 +1193,19 @@
       "sensor_height_mm": 12.6,
       "resolution_w": null,
       "resolution_h": null,
-      "image_url": null,
-      "image_license_hint": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Feb2015_Canon_EOS_7D_Mark_II_img2_-_with_Canon50.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "image_license_hint": "CC BY-SA 3.0",
       "release_date": "2015-01-01",
       "sources": [
         "camera_sensor_db",
-        "internet_archive"
+        "internet_archive",
+        "wikimedia_commons"
       ],
       "match_confidence": 100.0,
-      "completeness_score": 0.6,
+      "completeness_score": 0.7,
       "quality_tier": "mittel",
       "quality_flags": [
-        "kein_bild",
+        "bild_via_wikimedia_fallback",
         "datum_via_internet_archive_fallback",
         "nur_eine_quelle"
       ]
@@ -1215,18 +1220,19 @@
       "sensor_height_mm": 12.7,
       "resolution_w": null,
       "resolution_h": null,
-      "image_url": null,
-      "image_license_hint": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Adapted_Lens_on_Mirrorless_Camera_%28side_view%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "image_license_hint": "CC0",
       "release_date": "2015-05-06",
       "sources": [
         "camera_sensor_db",
-        "internet_archive"
+        "internet_archive",
+        "wikimedia_commons"
       ],
       "match_confidence": 100.0,
-      "completeness_score": 0.6,
+      "completeness_score": 0.7,
       "quality_tier": "mittel",
       "quality_flags": [
-        "kein_bild",
+        "bild_via_wikimedia_fallback",
         "datum_via_internet_archive_fallback",
         "nur_eine_quelle"
       ]
@@ -1241,18 +1247,19 @@
       "sensor_height_mm": 13.8,
       "resolution_w": null,
       "resolution_h": null,
-      "image_url": null,
-      "image_license_hint": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Village_de_Lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "image_license_hint": "CC BY-SA 4.0",
       "release_date": "2014-09-11",
       "sources": [
         "camera_sensor_db",
-        "internet_archive"
+        "internet_archive",
+        "wikimedia_commons"
       ],
       "match_confidence": 100.0,
-      "completeness_score": 0.6,
+      "completeness_score": 0.7,
       "quality_tier": "mittel",
       "quality_flags": [
-        "kein_bild",
+        "bild_via_wikimedia_fallback",
         "datum_via_internet_archive_fallback",
         "nur_eine_quelle"
       ]
@@ -1267,18 +1274,19 @@
       "sensor_height_mm": 13.8,
       "resolution_w": null,
       "resolution_h": null,
-      "image_url": null,
-      "image_license_hint": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Village_de_Lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "image_license_hint": "CC BY-SA 4.0",
       "release_date": "2019-04-15",
       "sources": [
         "camera_sensor_db",
-        "internet_archive"
+        "internet_archive",
+        "wikimedia_commons"
       ],
       "match_confidence": 100.0,
-      "completeness_score": 0.6,
+      "completeness_score": 0.7,
       "quality_tier": "mittel",
       "quality_flags": [
-        "kein_bild",
+        "bild_via_wikimedia_fallback",
         "datum_via_internet_archive_fallback",
         "nur_eine_quelle"
       ]
@@ -1293,18 +1301,19 @@
       "sensor_height_mm": 13.8,
       "resolution_w": null,
       "resolution_h": null,
-      "image_url": null,
-      "image_license_hint": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Canon_C_300.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "image_license_hint": "CC BY-SA 4.0",
       "release_date": "2011-11-04",
       "sources": [
         "camera_sensor_db",
-        "internet_archive"
+        "internet_archive",
+        "wikimedia_commons"
       ],
       "match_confidence": 100.0,
-      "completeness_score": 0.6,
+      "completeness_score": 0.7,
       "quality_tier": "mittel",
       "quality_flags": [
-        "kein_bild",
+        "bild_via_wikimedia_fallback",
         "datum_via_internet_archive_fallback",
         "nur_eine_quelle"
       ]
@@ -1319,17 +1328,18 @@
       "sensor_height_mm": 13.8,
       "resolution_w": null,
       "resolution_h": null,
-      "image_url": null,
-      "image_license_hint": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Village_de_Lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "image_license_hint": "CC BY-SA 4.0",
       "release_date": null,
       "sources": [
-        "camera_sensor_db"
+        "camera_sensor_db",
+        "wikimedia_commons"
       ],
       "match_confidence": 100.0,
-      "completeness_score": 0.5,
+      "completeness_score": 0.6,
       "quality_tier": "mittel",
       "quality_flags": [
-        "kein_bild",
+        "bild_via_wikimedia_fallback",
         "nur_eine_quelle"
       ]
     },
@@ -1599,7 +1609,7 @@
       ]
     },
     {
-      "id": "grp_01077",
+      "id": "grp_01097",
       "brand": "Concord",
       "model": "Le Clic LC17",
       "canonical_name": "Concord Le Clic LC17",
@@ -1623,7 +1633,7 @@
       ]
     },
     {
-      "id": "grp_01100",
+      "id": "grp_01064",
       "brand": "Contax",
       "model": "Ia-CnAM 43086",
       "canonical_name": "Contax Ia-CnAM 43086",
@@ -1921,7 +1931,7 @@
       ]
     },
     {
-      "id": "grp_01097",
+      "id": "grp_01081",
       "brand": "Drs Technologies",
       "model": "AN/PAS-13",
       "canonical_name": "Drs Technologies AN/PAS-13",
@@ -1970,7 +1980,7 @@
       ]
     },
     {
-      "id": "grp_01079",
+      "id": "grp_01099",
       "brand": "Ferrania Technologies S.P.A",
       "model": "Q117464053",
       "canonical_name": "Ferrania Technologies S.P.A Q117464053",
@@ -2191,7 +2201,7 @@
       ]
     },
     {
-      "id": "grp_01065",
+      "id": "grp_01066",
       "brand": "Gaumont",
       "model": "\"Stereo Block Notes\" stereoscopic camera - CnAM 16941",
       "canonical_name": "Gaumont \"Stereo Block Notes\" stereoscopic camera - CnAM 16941",
@@ -2215,7 +2225,7 @@
       ]
     },
     {
-      "id": "grp_01080",
+      "id": "grp_01100",
       "brand": "General Electric",
       "model": "PE-350",
       "canonical_name": "General Electric PE-350",
@@ -2772,7 +2782,7 @@
       ]
     },
     {
-      "id": "grp_01108",
+      "id": "grp_01091",
       "brand": "Jvc",
       "model": "GR-D870",
       "canonical_name": "Jvc GR-D870",
@@ -2846,7 +2856,7 @@
       ]
     },
     {
-      "id": "grp_01109",
+      "id": "grp_01092",
       "brand": "Konica Minolta",
       "model": "Q131675054",
       "canonical_name": "Konica Minolta Q131675054",
@@ -2871,7 +2881,7 @@
       ]
     },
     {
-      "id": "grp_01098",
+      "id": "grp_01082",
       "brand": "L3Harris Technologies",
       "model": "AN/PAS-13",
       "canonical_name": "L3Harris Technologies AN/PAS-13",
@@ -2895,7 +2905,7 @@
       ]
     },
     {
-      "id": "grp_01073",
+      "id": "grp_01074",
       "brand": "Leica Camera",
       "model": "Leica II",
       "canonical_name": "Leica Camera Leica II",
@@ -2919,7 +2929,7 @@
       ]
     },
     {
-      "id": "grp_01072",
+      "id": "grp_01073",
       "brand": "Leica Camera",
       "model": "Q125876801",
       "canonical_name": "Leica Camera Q125876801",
@@ -2944,7 +2954,7 @@
       ]
     },
     {
-      "id": "grp_01103",
+      "id": "grp_01086",
       "brand": "Leonardo Drs",
       "model": "AN/PAS-35",
       "canonical_name": "Leonardo Drs AN/PAS-35",
@@ -3065,7 +3075,7 @@
       ]
     },
     {
-      "id": "grp_01093",
+      "id": "grp_01109",
       "brand": "Logitech For Business",
       "model": "Rally Camera",
       "canonical_name": "Logitech For Business Rally Camera",
@@ -3090,7 +3100,7 @@
       ]
     },
     {
-      "id": "grp_01067",
+      "id": "grp_01068",
       "brand": "Malin Space Science Systems",
       "model": "Context Camera",
       "canonical_name": "Malin Space Science Systems Context Camera",
@@ -3115,7 +3125,7 @@
       ]
     },
     {
-      "id": "grp_01066",
+      "id": "grp_01067",
       "brand": "Malin Space Science Systems",
       "model": "ShadowCam",
       "canonical_name": "Malin Space Science Systems ShadowCam",
@@ -3285,7 +3295,7 @@
       ]
     },
     {
-      "id": "grp_01068",
+      "id": "grp_01069",
       "brand": "Netatmo",
       "model": "Presence Outdoor Camera",
       "canonical_name": "Netatmo Presence Outdoor Camera",
@@ -3309,7 +3319,7 @@
       ]
     },
     {
-      "id": "grp_01069",
+      "id": "grp_01070",
       "brand": "Netatmo",
       "model": "Welcome Smart Home Camera",
       "canonical_name": "Netatmo Welcome Smart Home Camera",
@@ -3334,7 +3344,7 @@
       ]
     },
     {
-      "id": "grp_00090",
+      "id": "grp_00092",
       "brand": "Nikon",
       "model": "Coolpix P1100",
       "canonical_name": "Nikon Coolpix P1100",
@@ -3359,7 +3369,7 @@
       ]
     },
     {
-      "id": "grp_00091",
+      "id": "grp_00090",
       "brand": "Nikon",
       "model": "Coolscan 5000 ED",
       "canonical_name": "Nikon Coolscan 5000 ED",
@@ -3383,7 +3393,7 @@
       ]
     },
     {
-      "id": "grp_00092",
+      "id": "grp_00091",
       "brand": "Nikon",
       "model": "Coolscan V ED",
       "canonical_name": "Nikon Coolscan V ED",
@@ -3663,7 +3673,7 @@
       ]
     },
     {
-      "id": "grp_01085",
+      "id": "grp_01104",
       "brand": "Nintendo",
       "model": "Hello Kitty Pocket Camera",
       "canonical_name": "Nintendo Hello Kitty Pocket Camera",
@@ -3688,7 +3698,7 @@
       ]
     },
     {
-      "id": "grp_01092",
+      "id": "grp_01108",
       "brand": "OM System",
       "model": "OM-5 Mark II + M.Zuiko 14-150mm F4.0-5.6 II kit",
       "canonical_name": "OM System OM-5 Mark II + M.Zuiko 14-150mm F4.0-5.6 II kit",
@@ -3712,7 +3722,7 @@
       ]
     },
     {
-      "id": "grp_01078",
+      "id": "grp_01098",
       "brand": "Officine Galileo",
       "model": "Q117464053",
       "canonical_name": "Officine Galileo Q117464053",
@@ -4185,7 +4195,7 @@
       ]
     },
     {
-      "id": "grp_01091",
+      "id": "grp_01093",
       "brand": "Panasonic Holdings Corporation",
       "model": "Panasonic AG-HPX371 E",
       "canonical_name": "Panasonic Holdings Corporation Panasonic AG-HPX371 E",
@@ -4209,7 +4219,7 @@
       ]
     },
     {
-      "id": "grp_01089",
+      "id": "grp_01094",
       "brand": "Panasonic Holdings Corporation",
       "model": "Panasonic Lumix DC-G100",
       "canonical_name": "Panasonic Holdings Corporation Panasonic Lumix DC-G100",
@@ -4233,7 +4243,7 @@
       ]
     },
     {
-      "id": "grp_01090",
+      "id": "grp_01095",
       "brand": "Panasonic Holdings Corporation",
       "model": "Q137713192",
       "canonical_name": "Panasonic Holdings Corporation Q137713192",
@@ -4315,19 +4325,18 @@
       "sensor_height_mm": 21.6,
       "resolution_w": 8192,
       "resolution_h": 4320,
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Village_de_Lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "image_license_hint": "CC BY-SA 4.0",
+      "image_url": null,
+      "image_license_hint": null,
       "release_date": null,
       "sources": [
         "camera_sensor_db",
-        "wikidata",
-        "wikimedia_commons"
+        "wikidata"
       ],
       "match_confidence": 100.0,
-      "completeness_score": 0.8,
-      "quality_tier": "hoch",
+      "completeness_score": 0.7,
+      "quality_tier": "mittel",
       "quality_flags": [
-        "bild_via_wikimedia_fallback",
+        "kein_bild",
         "feldkonflikte:model,canonical_name"
       ]
     },
@@ -4341,23 +4350,22 @@
       "sensor_height_mm": 21.6,
       "resolution_w": 8192,
       "resolution_h": 4320,
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Village_de_Lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "image_license_hint": "CC BY-SA 4.0",
+      "image_url": null,
+      "image_license_hint": null,
       "release_date": null,
       "sources": [
         "camera_sensor_db",
-        "wikidata",
-        "wikimedia_commons"
+        "wikidata"
       ],
       "match_confidence": 100.0,
-      "completeness_score": 0.8,
-      "quality_tier": "hoch",
+      "completeness_score": 0.7,
+      "quality_tier": "mittel",
       "quality_flags": [
-        "bild_via_wikimedia_fallback"
+        "kein_bild"
       ]
     },
     {
-      "id": "grp_01094",
+      "id": "grp_01078",
       "brand": "Pentacon",
       "model": "Praktica LTL2",
       "canonical_name": "Pentacon Praktica LTL2",
@@ -4381,7 +4389,7 @@
       ]
     },
     {
-      "id": "grp_01075",
+      "id": "grp_01076",
       "brand": "Polaroid Corporation",
       "model": "I-Zone",
       "canonical_name": "Polaroid Corporation I-Zone",
@@ -4405,7 +4413,7 @@
       ]
     },
     {
-      "id": "grp_01074",
+      "id": "grp_01075",
       "brand": "Polaroid Corporation",
       "model": "Polaroid 35mm AF",
       "canonical_name": "Polaroid Corporation Polaroid 35mm AF",
@@ -4429,7 +4437,7 @@
       ]
     },
     {
-      "id": "grp_01070",
+      "id": "grp_01071",
       "brand": "Praktica",
       "model": "DCZ 10.4",
       "canonical_name": "Praktica DCZ 10.4",
@@ -4453,7 +4461,7 @@
       ]
     },
     {
-      "id": "grp_01104",
+      "id": "grp_01087",
       "brand": "Pudu Robotics",
       "model": "Kerfuś",
       "canonical_name": "Pudu Robotics Kerfuś",
@@ -4477,7 +4485,7 @@
       ]
     },
     {
-      "id": "grp_01099",
+      "id": "grp_01083",
       "brand": "Q431361",
       "model": "Polaroid Palette",
       "canonical_name": "Q431361 Polaroid Palette",
@@ -4534,18 +4542,17 @@
       "sensor_height_mm": 14.58,
       "resolution_w": 5120,
       "resolution_h": 2700,
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Village_de_Lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "image_license_hint": "CC BY-SA 4.0",
+      "image_url": null,
+      "image_license_hint": null,
       "release_date": null,
       "sources": [
-        "camera_sensor_db",
-        "wikimedia_commons"
+        "camera_sensor_db"
       ],
       "match_confidence": 100.0,
-      "completeness_score": 0.8,
-      "quality_tier": "hoch",
+      "completeness_score": 0.7,
+      "quality_tier": "mittel",
       "quality_flags": [
-        "bild_via_wikimedia_fallback",
+        "kein_bild",
         "nur_eine_quelle"
       ]
     },
@@ -4559,18 +4566,17 @@
       "sensor_height_mm": 18.0,
       "resolution_w": 5120,
       "resolution_h": 3000,
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Village_de_Lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "image_license_hint": "CC BY-SA 4.0",
+      "image_url": null,
+      "image_license_hint": null,
       "release_date": null,
       "sources": [
-        "camera_sensor_db",
-        "wikimedia_commons"
+        "camera_sensor_db"
       ],
       "match_confidence": 100.0,
-      "completeness_score": 0.8,
-      "quality_tier": "hoch",
+      "completeness_score": 0.7,
+      "quality_tier": "mittel",
       "quality_flags": [
-        "bild_via_wikimedia_fallback",
+        "kein_bild",
         "nur_eine_quelle"
       ]
     },
@@ -4584,18 +4590,17 @@
       "sensor_height_mm": 15.77,
       "resolution_w": 8192,
       "resolution_h": 4320,
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Village_de_Lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "image_license_hint": "CC BY-SA 4.0",
+      "image_url": null,
+      "image_license_hint": null,
       "release_date": null,
       "sources": [
-        "camera_sensor_db",
-        "wikimedia_commons"
+        "camera_sensor_db"
       ],
       "match_confidence": 100.0,
-      "completeness_score": 0.8,
-      "quality_tier": "hoch",
+      "completeness_score": 0.7,
+      "quality_tier": "mittel",
       "quality_flags": [
-        "bild_via_wikimedia_fallback",
+        "kein_bild",
         "nur_eine_quelle"
       ]
     },
@@ -4609,18 +4614,17 @@
       "sensor_height_mm": 14.26,
       "resolution_w": 6144,
       "resolution_h": 3240,
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Village_de_Lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "image_license_hint": "CC BY-SA 4.0",
+      "image_url": null,
+      "image_license_hint": null,
       "release_date": null,
       "sources": [
-        "camera_sensor_db",
-        "wikimedia_commons"
+        "camera_sensor_db"
       ],
       "match_confidence": 100.0,
-      "completeness_score": 0.8,
-      "quality_tier": "hoch",
+      "completeness_score": 0.7,
+      "quality_tier": "mittel",
       "quality_flags": [
-        "bild_via_wikimedia_fallback",
+        "kein_bild",
         "nur_eine_quelle"
       ]
     },
@@ -4634,18 +4638,17 @@
       "sensor_height_mm": 12.44,
       "resolution_w": 4096,
       "resolution_h": 2304,
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Lens_circulation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "image_license_hint": "CC BY-SA 4.0",
+      "image_url": null,
+      "image_license_hint": null,
       "release_date": null,
       "sources": [
-        "camera_sensor_db",
-        "wikimedia_commons"
+        "camera_sensor_db"
       ],
       "match_confidence": 100.0,
-      "completeness_score": 0.8,
-      "quality_tier": "hoch",
+      "completeness_score": 0.7,
+      "quality_tier": "mittel",
       "quality_flags": [
-        "bild_via_wikimedia_fallback",
+        "kein_bild",
         "feldkonflikte:model,canonical_name"
       ]
     },
@@ -4659,18 +4662,17 @@
       "sensor_height_mm": 10.8,
       "resolution_w": 4608,
       "resolution_h": 2160,
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Village_de_Lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "image_license_hint": "CC BY-SA 4.0",
+      "image_url": null,
+      "image_license_hint": null,
       "release_date": null,
       "sources": [
-        "camera_sensor_db",
-        "wikimedia_commons"
+        "camera_sensor_db"
       ],
       "match_confidence": 100.0,
-      "completeness_score": 0.8,
-      "quality_tier": "hoch",
+      "completeness_score": 0.7,
+      "quality_tier": "mittel",
       "quality_flags": [
-        "bild_via_wikimedia_fallback",
+        "kein_bild",
         "nur_eine_quelle"
       ]
     },
@@ -4684,18 +4686,17 @@
       "sensor_height_mm": 14.58,
       "resolution_w": 5120,
       "resolution_h": 2700,
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Village_de_Lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "image_license_hint": "CC BY-SA 4.0",
+      "image_url": null,
+      "image_license_hint": null,
       "release_date": null,
       "sources": [
-        "camera_sensor_db",
-        "wikimedia_commons"
+        "camera_sensor_db"
       ],
       "match_confidence": 100.0,
-      "completeness_score": 0.8,
-      "quality_tier": "hoch",
+      "completeness_score": 0.7,
+      "quality_tier": "mittel",
       "quality_flags": [
-        "bild_via_wikimedia_fallback",
+        "kein_bild",
         "nur_eine_quelle"
       ]
     },
@@ -4709,18 +4710,17 @@
       "sensor_height_mm": 13.49,
       "resolution_w": 5120,
       "resolution_h": 2700,
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Village_de_Lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "image_license_hint": "CC BY-SA 4.0",
+      "image_url": null,
+      "image_license_hint": null,
       "release_date": null,
       "sources": [
-        "camera_sensor_db",
-        "wikimedia_commons"
+        "camera_sensor_db"
       ],
       "match_confidence": 100.0,
-      "completeness_score": 0.8,
-      "quality_tier": "hoch",
+      "completeness_score": 0.7,
+      "quality_tier": "mittel",
       "quality_flags": [
-        "bild_via_wikimedia_fallback",
+        "kein_bild",
         "nur_eine_quelle"
       ]
     },
@@ -4845,7 +4845,7 @@
       ]
     },
     {
-      "id": "grp_01076",
+      "id": "grp_01096",
       "brand": "Red Digital Cinema Camera Company",
       "model": "Red Epic",
       "canonical_name": "Red Digital Cinema Camera Company Red Epic",
@@ -4870,7 +4870,7 @@
       ]
     },
     {
-      "id": "grp_01105",
+      "id": "grp_01088",
       "brand": "Ricoh",
       "model": "PENTAX 17",
       "canonical_name": "Ricoh PENTAX 17",
@@ -4894,7 +4894,7 @@
       ]
     },
     {
-      "id": "grp_01064",
+      "id": "grp_01065",
       "brand": "Ring",
       "model": "Always Home Cam",
       "canonical_name": "Ring Always Home Cam",
@@ -4919,7 +4919,7 @@
       ]
     },
     {
-      "id": "grp_01107",
+      "id": "grp_01090",
       "brand": "Rollei",
       "model": "flex 6000 System",
       "canonical_name": "Rollei flex 6000 System",
@@ -4943,7 +4943,7 @@
       ]
     },
     {
-      "id": "grp_01106",
+      "id": "grp_01089",
       "brand": "Rollei",
       "model": "flex SLX",
       "canonical_name": "Rollei flex SLX",
@@ -5039,7 +5039,7 @@
       ]
     },
     {
-      "id": "grp_01086",
+      "id": "grp_01105",
       "brand": "Sanrio",
       "model": "Hello Kitty Pocket Camera",
       "canonical_name": "Sanrio Hello Kitty Pocket Camera",
@@ -5064,7 +5064,7 @@
       ]
     },
     {
-      "id": "grp_01101",
+      "id": "grp_01084",
       "brand": "Secam",
       "model": "\"Stylophot Luxe\" camera, circa 1950",
       "canonical_name": "Secam \"Stylophot Luxe\" camera, circa 1950",
@@ -5088,7 +5088,7 @@
       ]
     },
     {
-      "id": "grp_01083",
+      "id": "grp_01077",
       "brand": "Seiko Epson",
       "model": "Epson Perfection V200 Photo",
       "canonical_name": "Seiko Epson Epson Perfection V200 Photo",
@@ -5137,7 +5137,7 @@
       ]
     },
     {
-      "id": "grp_01088",
+      "id": "grp_01107",
       "brand": "Société Lumière",
       "model": "Lumière Super ELJY",
       "canonical_name": "Société Lumière Lumière Super ELJY",
@@ -6342,7 +6342,7 @@
       ]
     },
     {
-      "id": "grp_01102",
+      "id": "grp_01085",
       "brand": "Steineck Camera Werk",
       "model": "Steineck ABC",
       "canonical_name": "Steineck Camera Werk Steineck ABC",
@@ -6462,7 +6462,7 @@
       ]
     },
     {
-      "id": "grp_00978",
+      "id": "grp_00952",
       "brand": "Unbekannt",
       "model": "\"Photo-notebook\" camera by Rudolph Krügener, 1888",
       "canonical_name": "Unbekannt \"Photo-notebook\" camera by Rudolph Krügener, 1888",
@@ -6679,7 +6679,7 @@
       ]
     },
     {
-      "id": "grp_00938",
+      "id": "grp_01004",
       "brand": "Unbekannt",
       "model": "Autokon",
       "canonical_name": "Unbekannt Autokon",
@@ -6776,7 +6776,7 @@
       ]
     },
     {
-      "id": "grp_00939",
+      "id": "grp_01005",
       "brand": "Unbekannt",
       "model": "Bolyguard SG2060-K",
       "canonical_name": "Unbekannt Bolyguard SG2060-K",
@@ -6800,7 +6800,7 @@
       ]
     },
     {
-      "id": "grp_00932",
+      "id": "grp_00999",
       "brand": "Unbekannt",
       "model": "Camera of the Italian Archaeological Mission (with tripod)",
       "canonical_name": "Unbekannt Camera of the Italian Archaeological Mission (with tripod)",
@@ -6849,7 +6849,7 @@
       ]
     },
     {
-      "id": "grp_00933",
+      "id": "grp_00929",
       "brand": "Unbekannt",
       "model": "Canon EOS Rebel GII",
       "canonical_name": "Unbekannt Canon EOS Rebel GII",
@@ -6874,7 +6874,7 @@
       ]
     },
     {
-      "id": "grp_00956",
+      "id": "grp_00930",
       "brand": "Unbekannt",
       "model": "Chromagraph DC 300",
       "canonical_name": "Unbekannt Chromagraph DC 300",
@@ -6946,7 +6946,7 @@
       ]
     },
     {
-      "id": "grp_00981",
+      "id": "grp_00955",
       "brand": "Unbekannt",
       "model": "CodeCheck app",
       "canonical_name": "Unbekannt CodeCheck app",
@@ -7020,7 +7020,7 @@
       ]
     },
     {
-      "id": "grp_00962",
+      "id": "grp_00936",
       "brand": "Unbekannt",
       "model": "CueCat",
       "canonical_name": "Unbekannt CueCat",
@@ -7142,7 +7142,7 @@
       ]
     },
     {
-      "id": "grp_00936",
+      "id": "grp_01002",
       "brand": "Unbekannt",
       "model": "FogCam",
       "canonical_name": "Unbekannt FogCam",
@@ -7192,7 +7192,7 @@
       ]
     },
     {
-      "id": "grp_00958",
+      "id": "grp_00932",
       "brand": "Unbekannt",
       "model": "Glyphoscopes",
       "canonical_name": "Unbekannt Glyphoscopes",
@@ -7217,7 +7217,7 @@
       ]
     },
     {
-      "id": "grp_00976",
+      "id": "grp_00950",
       "brand": "Unbekannt",
       "model": "Hasselblad 500 EL, 1968 - Musée Nicéphore Niépce",
       "canonical_name": "Unbekannt Hasselblad 500 EL, 1968 - Musée Nicéphore Niépce",
@@ -7241,7 +7241,7 @@
       ]
     },
     {
-      "id": "grp_00984",
+      "id": "grp_00958",
       "brand": "Unbekannt",
       "model": "Hasselblad 500 EL/M at Cité de l'Espace",
       "canonical_name": "Unbekannt Hasselblad 500 EL/M at Cité de l'Espace",
@@ -7290,7 +7290,7 @@
       ]
     },
     {
-      "id": "grp_00940",
+      "id": "grp_01007",
       "brand": "Unbekannt",
       "model": "Hunting camera",
       "canonical_name": "Unbekannt Hunting camera",
@@ -7364,7 +7364,7 @@
       ]
     },
     {
-      "id": "grp_00991",
+      "id": "grp_00965",
       "brand": "Unbekannt",
       "model": "JVC GR-D200",
       "canonical_name": "Unbekannt JVC GR-D200",
@@ -7438,7 +7438,7 @@
       ]
     },
     {
-      "id": "grp_00968",
+      "id": "grp_00942",
       "brand": "Unbekannt",
       "model": "Kodak F3 DCS-CnAM 43706",
       "canonical_name": "Unbekannt Kodak F3 DCS-CnAM 43706",
@@ -7486,7 +7486,7 @@
       ]
     },
     {
-      "id": "grp_00986",
+      "id": "grp_00960",
       "brand": "Unbekannt",
       "model": "Kodak instant camera",
       "canonical_name": "Unbekannt Kodak instant camera",
@@ -7536,7 +7536,7 @@
       ]
     },
     {
-      "id": "grp_00980",
+      "id": "grp_00954",
       "brand": "Unbekannt",
       "model": "Le Franceville",
       "canonical_name": "Unbekannt Le Franceville",
@@ -7584,7 +7584,7 @@
       ]
     },
     {
-      "id": "grp_00966",
+      "id": "grp_00940",
       "brand": "Unbekannt",
       "model": "Logitech VideoMan-Musée Bolo",
       "canonical_name": "Unbekannt Logitech VideoMan-Musée Bolo",
@@ -7828,7 +7828,7 @@
       ]
     },
     {
-      "id": "grp_00988",
+      "id": "grp_00962",
       "brand": "Unbekannt",
       "model": "Panasonic SDR-S26",
       "canonical_name": "Unbekannt Panasonic SDR-S26",
@@ -7852,7 +7852,7 @@
       ]
     },
     {
-      "id": "grp_00973",
+      "id": "grp_00947",
       "brand": "Unbekannt",
       "model": "Photo album camera-CNAM 16483",
       "canonical_name": "Unbekannt Photo album camera-CNAM 16483",
@@ -7876,7 +7876,7 @@
       ]
     },
     {
-      "id": "grp_00970",
+      "id": "grp_00944",
       "brand": "Unbekannt",
       "model": "Photo-Tie",
       "canonical_name": "Unbekannt Photo-Tie",
@@ -7900,7 +7900,7 @@
       ]
     },
     {
-      "id": "grp_00967",
+      "id": "grp_00941",
       "brand": "Unbekannt",
       "model": "Photo-revolver-CNAM 16477",
       "canonical_name": "Unbekannt Photo-revolver-CNAM 16477",
@@ -7924,7 +7924,7 @@
       ]
     },
     {
-      "id": "grp_00969",
+      "id": "grp_00943",
       "brand": "Unbekannt",
       "model": "Photographic hat-CNAM 43936",
       "canonical_name": "Unbekannt Photographic hat-CNAM 43936",
@@ -7997,7 +7997,7 @@
       ]
     },
     {
-      "id": "grp_00989",
+      "id": "grp_00963",
       "brand": "Unbekannt",
       "model": "Polaroid 600 series",
       "canonical_name": "Unbekannt Polaroid 600 series",
@@ -8022,7 +8022,7 @@
       ]
     },
     {
-      "id": "grp_00983",
+      "id": "grp_00957",
       "brand": "Unbekannt",
       "model": "Pouva Start",
       "canonical_name": "Unbekannt Pouva Start",
@@ -8047,7 +8047,7 @@
       ]
     },
     {
-      "id": "grp_00990",
+      "id": "grp_00964",
       "brand": "Unbekannt",
       "model": "Praktina",
       "canonical_name": "Unbekannt Praktina",
@@ -8095,7 +8095,7 @@
       ]
     },
     {
-      "id": "grp_00930",
+      "id": "grp_00997",
       "brand": "Unbekannt",
       "model": "Q108329121",
       "canonical_name": "Unbekannt Q108329121",
@@ -8168,7 +8168,7 @@
       ]
     },
     {
-      "id": "grp_00987",
+      "id": "grp_00961",
       "brand": "Unbekannt",
       "model": "Q127445131",
       "canonical_name": "Unbekannt Q127445131",
@@ -8193,7 +8193,7 @@
       ]
     },
     {
-      "id": "grp_00929",
+      "id": "grp_01006",
       "brand": "Unbekannt",
       "model": "Q132525416",
       "canonical_name": "Unbekannt Q132525416",
@@ -8218,7 +8218,7 @@
       ]
     },
     {
-      "id": "grp_00937",
+      "id": "grp_01003",
       "brand": "Unbekannt",
       "model": "Q136826009",
       "canonical_name": "Unbekannt Q136826009",
@@ -8243,7 +8243,7 @@
       ]
     },
     {
-      "id": "grp_00992",
+      "id": "grp_00966",
       "brand": "Unbekannt",
       "model": "Q141866506",
       "canonical_name": "Unbekannt Q141866506",
@@ -8268,7 +8268,7 @@
       ]
     },
     {
-      "id": "grp_00993",
+      "id": "grp_00967",
       "brand": "Unbekannt",
       "model": "Q141866507",
       "canonical_name": "Unbekannt Q141866507",
@@ -8293,7 +8293,7 @@
       ]
     },
     {
-      "id": "grp_00995",
+      "id": "grp_00969",
       "brand": "Unbekannt",
       "model": "Q141866517",
       "canonical_name": "Unbekannt Q141866517",
@@ -8318,7 +8318,7 @@
       ]
     },
     {
-      "id": "grp_00994",
+      "id": "grp_00968",
       "brand": "Unbekannt",
       "model": "Q141866518",
       "canonical_name": "Unbekannt Q141866518",
@@ -8343,7 +8343,7 @@
       ]
     },
     {
-      "id": "grp_00996",
+      "id": "grp_00970",
       "brand": "Unbekannt",
       "model": "Q141866544",
       "canonical_name": "Unbekannt Q141866544",
@@ -8368,7 +8368,7 @@
       ]
     },
     {
-      "id": "grp_00997",
+      "id": "grp_00971",
       "brand": "Unbekannt",
       "model": "Q141866741",
       "canonical_name": "Unbekannt Q141866741",
@@ -8393,7 +8393,7 @@
       ]
     },
     {
-      "id": "grp_00998",
+      "id": "grp_00972",
       "brand": "Unbekannt",
       "model": "Q141866774",
       "canonical_name": "Unbekannt Q141866774",
@@ -8418,7 +8418,7 @@
       ]
     },
     {
-      "id": "grp_00999",
+      "id": "grp_00973",
       "brand": "Unbekannt",
       "model": "Q141866776",
       "canonical_name": "Unbekannt Q141866776",
@@ -8443,7 +8443,7 @@
       ]
     },
     {
-      "id": "grp_01000",
+      "id": "grp_00974",
       "brand": "Unbekannt",
       "model": "Q141866794",
       "canonical_name": "Unbekannt Q141866794",
@@ -8468,7 +8468,7 @@
       ]
     },
     {
-      "id": "grp_01001",
+      "id": "grp_00975",
       "brand": "Unbekannt",
       "model": "Q141866796",
       "canonical_name": "Unbekannt Q141866796",
@@ -8493,7 +8493,7 @@
       ]
     },
     {
-      "id": "grp_01002",
+      "id": "grp_00976",
       "brand": "Unbekannt",
       "model": "Q141866846",
       "canonical_name": "Unbekannt Q141866846",
@@ -8518,7 +8518,7 @@
       ]
     },
     {
-      "id": "grp_01003",
+      "id": "grp_00977",
       "brand": "Unbekannt",
       "model": "Q141866848",
       "canonical_name": "Unbekannt Q141866848",
@@ -8543,7 +8543,7 @@
       ]
     },
     {
-      "id": "grp_01004",
+      "id": "grp_00978",
       "brand": "Unbekannt",
       "model": "Q141866858",
       "canonical_name": "Unbekannt Q141866858",
@@ -8568,7 +8568,7 @@
       ]
     },
     {
-      "id": "grp_01005",
+      "id": "grp_00979",
       "brand": "Unbekannt",
       "model": "Q141866861",
       "canonical_name": "Unbekannt Q141866861",
@@ -8593,7 +8593,7 @@
       ]
     },
     {
-      "id": "grp_01006",
+      "id": "grp_00980",
       "brand": "Unbekannt",
       "model": "Q141866866",
       "canonical_name": "Unbekannt Q141866866",
@@ -8618,7 +8618,7 @@
       ]
     },
     {
-      "id": "grp_01007",
+      "id": "grp_00981",
       "brand": "Unbekannt",
       "model": "Q141866867",
       "canonical_name": "Unbekannt Q141866867",
@@ -8643,7 +8643,7 @@
       ]
     },
     {
-      "id": "grp_01008",
+      "id": "grp_00982",
       "brand": "Unbekannt",
       "model": "Q141866871",
       "canonical_name": "Unbekannt Q141866871",
@@ -8668,7 +8668,7 @@
       ]
     },
     {
-      "id": "grp_01009",
+      "id": "grp_00983",
       "brand": "Unbekannt",
       "model": "Q141866874",
       "canonical_name": "Unbekannt Q141866874",
@@ -8693,7 +8693,7 @@
       ]
     },
     {
-      "id": "grp_01010",
+      "id": "grp_00984",
       "brand": "Unbekannt",
       "model": "Q141866879",
       "canonical_name": "Unbekannt Q141866879",
@@ -8718,7 +8718,7 @@
       ]
     },
     {
-      "id": "grp_01011",
+      "id": "grp_00985",
       "brand": "Unbekannt",
       "model": "Q141866961",
       "canonical_name": "Unbekannt Q141866961",
@@ -8743,7 +8743,7 @@
       ]
     },
     {
-      "id": "grp_01012",
+      "id": "grp_00986",
       "brand": "Unbekannt",
       "model": "Q141867971",
       "canonical_name": "Unbekannt Q141867971",
@@ -8768,7 +8768,7 @@
       ]
     },
     {
-      "id": "grp_01013",
+      "id": "grp_00987",
       "brand": "Unbekannt",
       "model": "Q141868203",
       "canonical_name": "Unbekannt Q141868203",
@@ -8793,7 +8793,7 @@
       ]
     },
     {
-      "id": "grp_01014",
+      "id": "grp_00988",
       "brand": "Unbekannt",
       "model": "Q141868279",
       "canonical_name": "Unbekannt Q141868279",
@@ -8818,7 +8818,7 @@
       ]
     },
     {
-      "id": "grp_01015",
+      "id": "grp_00989",
       "brand": "Unbekannt",
       "model": "Q141868376",
       "canonical_name": "Unbekannt Q141868376",
@@ -8843,7 +8843,7 @@
       ]
     },
     {
-      "id": "grp_00941",
+      "id": "grp_00990",
       "brand": "Unbekannt",
       "model": "Q141868411",
       "canonical_name": "Unbekannt Q141868411",
@@ -8868,7 +8868,7 @@
       ]
     },
     {
-      "id": "grp_00942",
+      "id": "grp_00991",
       "brand": "Unbekannt",
       "model": "Q141868423",
       "canonical_name": "Unbekannt Q141868423",
@@ -8893,7 +8893,7 @@
       ]
     },
     {
-      "id": "grp_00943",
+      "id": "grp_00992",
       "brand": "Unbekannt",
       "model": "Q141868495",
       "canonical_name": "Unbekannt Q141868495",
@@ -8918,7 +8918,7 @@
       ]
     },
     {
-      "id": "grp_00944",
+      "id": "grp_00993",
       "brand": "Unbekannt",
       "model": "Q141868551",
       "canonical_name": "Unbekannt Q141868551",
@@ -8943,7 +8943,7 @@
       ]
     },
     {
-      "id": "grp_00945",
+      "id": "grp_00994",
       "brand": "Unbekannt",
       "model": "Q141868631",
       "canonical_name": "Unbekannt Q141868631",
@@ -8968,7 +8968,7 @@
       ]
     },
     {
-      "id": "grp_00946",
+      "id": "grp_00995",
       "brand": "Unbekannt",
       "model": "Q141868986",
       "canonical_name": "Unbekannt Q141868986",
@@ -8993,7 +8993,7 @@
       ]
     },
     {
-      "id": "grp_00947",
+      "id": "grp_00996",
       "brand": "Unbekannt",
       "model": "Q141868990",
       "canonical_name": "Unbekannt Q141868990",
@@ -9018,7 +9018,7 @@
       ]
     },
     {
-      "id": "grp_00948",
+      "id": "grp_01008",
       "brand": "Unbekannt",
       "model": "Q141869448",
       "canonical_name": "Unbekannt Q141869448",
@@ -9043,7 +9043,7 @@
       ]
     },
     {
-      "id": "grp_00949",
+      "id": "grp_01009",
       "brand": "Unbekannt",
       "model": "Q141869544",
       "canonical_name": "Unbekannt Q141869544",
@@ -9068,7 +9068,7 @@
       ]
     },
     {
-      "id": "grp_00950",
+      "id": "grp_01010",
       "brand": "Unbekannt",
       "model": "Q141869567",
       "canonical_name": "Unbekannt Q141869567",
@@ -9093,7 +9093,7 @@
       ]
     },
     {
-      "id": "grp_00951",
+      "id": "grp_01011",
       "brand": "Unbekannt",
       "model": "Q141869601",
       "canonical_name": "Unbekannt Q141869601",
@@ -9118,7 +9118,7 @@
       ]
     },
     {
-      "id": "grp_00952",
+      "id": "grp_01012",
       "brand": "Unbekannt",
       "model": "Q141869612",
       "canonical_name": "Unbekannt Q141869612",
@@ -9143,7 +9143,7 @@
       ]
     },
     {
-      "id": "grp_00953",
+      "id": "grp_01013",
       "brand": "Unbekannt",
       "model": "Q141869717",
       "canonical_name": "Unbekannt Q141869717",
@@ -9168,7 +9168,7 @@
       ]
     },
     {
-      "id": "grp_00954",
+      "id": "grp_01014",
       "brand": "Unbekannt",
       "model": "Q141869821",
       "canonical_name": "Unbekannt Q141869821",
@@ -9193,7 +9193,7 @@
       ]
     },
     {
-      "id": "grp_00955",
+      "id": "grp_01015",
       "brand": "Unbekannt",
       "model": "Q141869858",
       "canonical_name": "Unbekannt Q141869858",
@@ -9218,7 +9218,7 @@
       ]
     },
     {
-      "id": "grp_00965",
+      "id": "grp_00939",
       "brand": "Unbekannt",
       "model": "Q25377413",
       "canonical_name": "Unbekannt Q25377413",
@@ -9292,7 +9292,7 @@
       ]
     },
     {
-      "id": "grp_00957",
+      "id": "grp_00931",
       "brand": "Unbekannt",
       "model": "Q2944281",
       "canonical_name": "Unbekannt Q2944281",
@@ -9317,7 +9317,7 @@
       ]
     },
     {
-      "id": "grp_00959",
+      "id": "grp_00933",
       "brand": "Unbekannt",
       "model": "Q3229142",
       "canonical_name": "Unbekannt Q3229142",
@@ -9342,7 +9342,7 @@
       ]
     },
     {
-      "id": "grp_00960",
+      "id": "grp_00934",
       "brand": "Unbekannt",
       "model": "Q3341817",
       "canonical_name": "Unbekannt Q3341817",
@@ -9367,7 +9367,7 @@
       ]
     },
     {
-      "id": "grp_00961",
+      "id": "grp_00935",
       "brand": "Unbekannt",
       "model": "Q3407411",
       "canonical_name": "Unbekannt Q3407411",
@@ -9417,7 +9417,7 @@
       ]
     },
     {
-      "id": "grp_00977",
+      "id": "grp_00951",
       "brand": "Unbekannt",
       "model": "Q97368020",
       "canonical_name": "Unbekannt Q97368020",
@@ -9467,7 +9467,7 @@
       ]
     },
     {
-      "id": "grp_00971",
+      "id": "grp_00945",
       "brand": "Unbekannt",
       "model": "Secret camera",
       "canonical_name": "Unbekannt Secret camera",
@@ -9491,7 +9491,7 @@
       ]
     },
     {
-      "id": "grp_00931",
+      "id": "grp_00998",
       "brand": "Unbekannt",
       "model": "Solarcan",
       "canonical_name": "Unbekannt Solarcan",
@@ -9516,7 +9516,7 @@
       ]
     },
     {
-      "id": "grp_00972",
+      "id": "grp_00946",
       "brand": "Unbekannt",
       "model": "Sony CCD-V8AF camcorder",
       "canonical_name": "Unbekannt Sony CCD-V8AF camcorder",
@@ -9540,7 +9540,7 @@
       ]
     },
     {
-      "id": "grp_00974",
+      "id": "grp_00948",
       "brand": "Unbekannt",
       "model": "Sony DCR-PC7E camcorder",
       "canonical_name": "Unbekannt Sony DCR-PC7E camcorder",
@@ -9564,7 +9564,7 @@
       ]
     },
     {
-      "id": "grp_00982",
+      "id": "grp_00956",
       "brand": "Unbekannt",
       "model": "Steineck ABC spy camera",
       "canonical_name": "Unbekannt Steineck ABC spy camera",
@@ -9613,7 +9613,7 @@
       ]
     },
     {
-      "id": "grp_00975",
+      "id": "grp_00949",
       "brand": "Unbekannt",
       "model": "Super Eljy-CnAM 40831",
       "canonical_name": "Unbekannt Super Eljy-CnAM 40831",
@@ -9687,7 +9687,7 @@
       ]
     },
     {
-      "id": "grp_00935",
+      "id": "grp_01001",
       "brand": "Unbekannt",
       "model": "TOPDON TC001",
       "canonical_name": "Unbekannt TOPDON TC001",
@@ -9711,7 +9711,7 @@
       ]
     },
     {
-      "id": "grp_00979",
+      "id": "grp_00953",
       "brand": "Unbekannt",
       "model": "The Kombi",
       "canonical_name": "Unbekannt The Kombi",
@@ -9735,7 +9735,7 @@
       ]
     },
     {
-      "id": "grp_00963",
+      "id": "grp_00937",
       "brand": "Unbekannt",
       "model": "Topcon RE-Super",
       "canonical_name": "Unbekannt Topcon RE-Super",
@@ -9784,7 +9784,7 @@
       ]
     },
     {
-      "id": "grp_00964",
+      "id": "grp_00938",
       "brand": "Unbekannt",
       "model": "Vest Pocket Kodak",
       "canonical_name": "Unbekannt Vest Pocket Kodak",
@@ -9834,7 +9834,7 @@
       ]
     },
     {
-      "id": "grp_00985",
+      "id": "grp_00959",
       "brand": "Unbekannt",
       "model": "Waistline",
       "canonical_name": "Unbekannt Waistline",
@@ -9859,7 +9859,7 @@
       ]
     },
     {
-      "id": "grp_00934",
+      "id": "grp_01000",
       "brand": "Unbekannt",
       "model": "WebCam NX Ultra",
       "canonical_name": "Unbekannt WebCam NX Ultra",
@@ -10427,7 +10427,7 @@
       ]
     },
     {
-      "id": "grp_01081",
+      "id": "grp_01101",
       "brand": "Unistellar",
       "model": "Q121189959",
       "canonical_name": "Unistellar Q121189959",
@@ -10452,7 +10452,7 @@
       ]
     },
     {
-      "id": "grp_01082",
+      "id": "grp_01102",
       "brand": "Unistellar",
       "model": "Q121189996",
       "canonical_name": "Unistellar Q121189996",
@@ -10526,7 +10526,7 @@
       ]
     },
     {
-      "id": "grp_01071",
+      "id": "grp_01072",
       "brand": "Withings",
       "model": "Home",
       "canonical_name": "Withings Home",
@@ -10574,7 +10574,7 @@
       ]
     },
     {
-      "id": "grp_01087",
+      "id": "grp_01106",
       "brand": "Zwo Astrophotography",
       "model": "Q137237773",
       "canonical_name": "Zwo Astrophotography Q137237773",

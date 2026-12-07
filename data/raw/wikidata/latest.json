@@ -1,6 +1,6 @@
 {
   "source": "wikidata",
-  "fetched_at": "2026-12-06T12-02-27Z",
+  "fetched_at": "2026-12-07T13-37-43Z",
   "record_count": 286,
   "records": [
     {
@@ -1277,6 +1277,16 @@
     },
     {
       "_source": "wikidata",
+      "qid": "Q55220370",
+      "label_raw": "Contax Ia-CnAM 43086",
+      "manufacturer_raw": "Contax",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Contax%20Ia-CnAM%2043086-IMG%205268-gradient.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
       "qid": "Q55401034",
       "label_raw": "JVC GR C1S camcorder",
       "manufacturer_raw": null,
@@ -1656,86 +1666,6 @@
     },
     {
       "_source": "wikidata",
-      "qid": "Q132525416",
-      "label_raw": "Q132525416",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q108329121",
-      "label_raw": "Q108329121",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Canon%20iNSPiC%20REC%20%28Pink%29%20-%201.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q110892987",
-      "label_raw": "Red Epic",
-      "manufacturer_raw": "Red Digital Cinema Camera Company",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q115185142",
-      "label_raw": "Solarcan",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q115617927",
-      "label_raw": "Concord Le Clic LC17",
-      "manufacturer_raw": "Concord",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Concord%20Le%20Clic%20LC17%20BV%20camera.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q117233390",
-      "label_raw": "Camera of the Italian Archaeological Mission (with tripod)",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Macchina%20fotografica%20della%20Missione%20Archeologica%20Italiana%20con%20cavalletto%20MEG%204983b.tif",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q117464053",
-      "label_raw": "Q117464053",
-      "manufacturer_raw": "Officine Galileo",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q117464053",
-      "label_raw": "Q117464053",
-      "manufacturer_raw": "Ferrania Technologies S.p.A",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
       "qid": "Q117477693",
       "label_raw": "Canon EOS Rebel GII",
       "manufacturer_raw": null,
@@ -1746,400 +1676,10 @@
     },
     {
       "_source": "wikidata",
-      "qid": "Q118123447",
-      "label_raw": "General Electric PE-350",
-      "manufacturer_raw": "General Electric",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": [
-        "GE PE-350"
-      ]
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q120645180",
-      "label_raw": "Canon camera",
-      "manufacturer_raw": "Canon Inc.",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Canon%20EOS-1DX%20Mark%20III.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q121189959",
-      "label_raw": "Q121189959",
-      "manufacturer_raw": "Unistellar",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q121189996",
-      "label_raw": "Q121189996",
-      "manufacturer_raw": "Unistellar",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q123759946",
-      "label_raw": "WebCam NX Ultra",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q124704808",
-      "label_raw": "TOPDON TC001",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/TOPDON%20TC001.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q129070692",
-      "label_raw": "FogCam",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q134570279",
-      "label_raw": "Nikon Coolpix P1100",
-      "manufacturer_raw": "Nikon",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": [
-        "P1100",
-        "Coolpix P1100"
-      ]
-    },
-    {
-      "_source": "wikidata",
       "qid": "Q135390738",
       "label_raw": "Epson Perfection V200 Photo",
       "manufacturer_raw": "Seiko Epson",
       "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q136826009",
-      "label_raw": "Q136826009",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q137194867",
-      "label_raw": "Autokon",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Autokon%201000DE.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q139935617",
-      "label_raw": "BUSHNELL BS368",
-      "manufacturer_raw": "Bushnell Corporation",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q140646615",
-      "label_raw": "Bolyguard SG2060-K",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Peuple-Loup-2018-04-kit-boly.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q137213303",
-      "label_raw": "Hello Kitty Pocket Camera",
-      "manufacturer_raw": "Nintendo",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q137213303",
-      "label_raw": "Hello Kitty Pocket Camera",
-      "manufacturer_raw": "Sanrio",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q137237773",
-      "label_raw": "Q137237773",
-      "manufacturer_raw": "ZWO Astrophotography",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q137261085",
-      "label_raw": "Lumière Super ELJY",
-      "manufacturer_raw": "Société Lumière",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Lumiere%20Super%20ELJY%20type3%20-%20LYPAR%2050mm%20f3.5.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": [
-        "Lumiere Super ELJY",
-        "Lumiere Super ELJY"
-      ]
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q137712838",
-      "label_raw": "Panasonic Lumix DC-G100",
-      "manufacturer_raw": "Panasonic Holdings Corporation",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Panasonic%20Lumix%20DC-G100%2024%20Oct%202020b.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q137713192",
-      "label_raw": "Q137713192",
-      "manufacturer_raw": "Panasonic Holdings Corporation",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q138027782",
-      "label_raw": "Hunting camera",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141154480",
-      "label_raw": "OM System OM-5 Mark II + M.Zuiko 14-150mm F4.0-5.6 II kit",
-      "manufacturer_raw": "OM Digital Solutions",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Right%20Front%20Body%20Black%20OM-5-II%2014-150mm%20Lens%20Jul26%20A7CR%2011368-71%20zsp.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": [
-        "OM System OM-5 Mark II + M.Zuiko Digital ED 14-150mm F4.0-5.6 II kit"
-      ]
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141978582",
-      "label_raw": "Rally Camera",
-      "manufacturer_raw": "Logitech",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141978582",
-      "label_raw": "Rally Camera",
-      "manufacturer_raw": "Logitech for Business",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141868411",
-      "label_raw": "Q141868411",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141868423",
-      "label_raw": "Q141868423",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141868495",
-      "label_raw": "Q141868495",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141868551",
-      "label_raw": "Q141868551",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141868631",
-      "label_raw": "Q141868631",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141868986",
-      "label_raw": "Q141868986",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141868990",
-      "label_raw": "Q141868990",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141869448",
-      "label_raw": "Q141869448",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141869544",
-      "label_raw": "Q141869544",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141869567",
-      "label_raw": "Q141869567",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141869601",
-      "label_raw": "Q141869601",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141869612",
-      "label_raw": "Q141869612",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141869717",
-      "label_raw": "Q141869717",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141869821",
-      "label_raw": "Q141869821",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141869858",
-      "label_raw": "Q141869858",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q142382893",
-      "label_raw": "Leica II",
-      "manufacturer_raw": "Leica Camera",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Leica-II-Camera-1932%20cropped.jpg",
       "release_date": null,
       "mount_raw": null,
       "aliases_raw": []
@@ -2373,16 +1913,6 @@
       "label_raw": "Photo-revolver-CNAM 16477",
       "manufacturer_raw": null,
       "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Photo-revolver-CNAM%2016477-IMG%205218-gradient.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q55220370",
-      "label_raw": "Contax Ia-CnAM 43086",
-      "manufacturer_raw": "Contax",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Contax%20Ia-CnAM%2043086-IMG%205268-gradient.jpg",
       "release_date": null,
       "mount_raw": null,
       "aliases_raw": []
@@ -2767,47 +2297,6 @@
     },
     {
       "_source": "wikidata",
-      "qid": "Q140010706",
-      "label_raw": "Panavision Millennium DXL",
-      "manufacturer_raw": "Panavision",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": [
-        "Millennium DXL",
-        "DXL"
-      ]
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q140010777",
-      "label_raw": "Panavision Millennium DXL2",
-      "manufacturer_raw": "Panavision",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": [
-        "Millennium DXL2",
-        "DXL2"
-      ]
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q140010820",
-      "label_raw": "Panavision Millennium DXL-M",
-      "manufacturer_raw": "Panavision",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": [
-        "Millennium DXL-M",
-        "Millennium DXL M",
-        "DXL-M",
-        "DXL M"
-      ]
-    },
-    {
-      "_source": "wikidata",
       "qid": "Q140353010",
       "label_raw": "JVC GR-D200",
       "manufacturer_raw": null,
@@ -3052,6 +2541,517 @@
       "label_raw": "Q141868376",
       "manufacturer_raw": null,
       "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141868411",
+      "label_raw": "Q141868411",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141868423",
+      "label_raw": "Q141868423",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141868495",
+      "label_raw": "Q141868495",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141868551",
+      "label_raw": "Q141868551",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141868631",
+      "label_raw": "Q141868631",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141868986",
+      "label_raw": "Q141868986",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141868990",
+      "label_raw": "Q141868990",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q108329121",
+      "label_raw": "Q108329121",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Canon%20iNSPiC%20REC%20%28Pink%29%20-%201.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q110892987",
+      "label_raw": "Red Epic",
+      "manufacturer_raw": "Red Digital Cinema Camera Company",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q115185142",
+      "label_raw": "Solarcan",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q115617927",
+      "label_raw": "Concord Le Clic LC17",
+      "manufacturer_raw": "Concord",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Concord%20Le%20Clic%20LC17%20BV%20camera.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q117233390",
+      "label_raw": "Camera of the Italian Archaeological Mission (with tripod)",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Macchina%20fotografica%20della%20Missione%20Archeologica%20Italiana%20con%20cavalletto%20MEG%204983b.tif",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q117464053",
+      "label_raw": "Q117464053",
+      "manufacturer_raw": "Officine Galileo",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q117464053",
+      "label_raw": "Q117464053",
+      "manufacturer_raw": "Ferrania Technologies S.p.A",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q118123447",
+      "label_raw": "General Electric PE-350",
+      "manufacturer_raw": "General Electric",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": [
+        "GE PE-350"
+      ]
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q120645180",
+      "label_raw": "Canon camera",
+      "manufacturer_raw": "Canon Inc.",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Canon%20EOS-1DX%20Mark%20III.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q121189959",
+      "label_raw": "Q121189959",
+      "manufacturer_raw": "Unistellar",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q121189996",
+      "label_raw": "Q121189996",
+      "manufacturer_raw": "Unistellar",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q123759946",
+      "label_raw": "WebCam NX Ultra",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q124704808",
+      "label_raw": "TOPDON TC001",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/TOPDON%20TC001.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q129070692",
+      "label_raw": "FogCam",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q134570279",
+      "label_raw": "Nikon Coolpix P1100",
+      "manufacturer_raw": "Nikon",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": [
+        "P1100",
+        "Coolpix P1100"
+      ]
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q136826009",
+      "label_raw": "Q136826009",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q137194867",
+      "label_raw": "Autokon",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Autokon%201000DE.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q139935617",
+      "label_raw": "BUSHNELL BS368",
+      "manufacturer_raw": "Bushnell Corporation",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q140646615",
+      "label_raw": "Bolyguard SG2060-K",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Peuple-Loup-2018-04-kit-boly.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q132525416",
+      "label_raw": "Q132525416",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q137213303",
+      "label_raw": "Hello Kitty Pocket Camera",
+      "manufacturer_raw": "Nintendo",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q137213303",
+      "label_raw": "Hello Kitty Pocket Camera",
+      "manufacturer_raw": "Sanrio",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q137237773",
+      "label_raw": "Q137237773",
+      "manufacturer_raw": "ZWO Astrophotography",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q137261085",
+      "label_raw": "Lumière Super ELJY",
+      "manufacturer_raw": "Société Lumière",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Lumiere%20Super%20ELJY%20type3%20-%20LYPAR%2050mm%20f3.5.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": [
+        "Lumiere Super ELJY",
+        "Lumiere Super ELJY"
+      ]
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q137712838",
+      "label_raw": "Panasonic Lumix DC-G100",
+      "manufacturer_raw": "Panasonic Holdings Corporation",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Panasonic%20Lumix%20DC-G100%2024%20Oct%202020b.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q137713192",
+      "label_raw": "Q137713192",
+      "manufacturer_raw": "Panasonic Holdings Corporation",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q138027782",
+      "label_raw": "Hunting camera",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q140010706",
+      "label_raw": "Panavision Millennium DXL",
+      "manufacturer_raw": "Panavision",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": [
+        "Millennium DXL",
+        "DXL"
+      ]
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q140010777",
+      "label_raw": "Panavision Millennium DXL2",
+      "manufacturer_raw": "Panavision",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": [
+        "Millennium DXL2",
+        "DXL2"
+      ]
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q140010820",
+      "label_raw": "Panavision Millennium DXL-M",
+      "manufacturer_raw": "Panavision",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": [
+        "Millennium DXL-M",
+        "Millennium DXL M",
+        "DXL-M",
+        "DXL M"
+      ]
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141154480",
+      "label_raw": "OM System OM-5 Mark II + M.Zuiko 14-150mm F4.0-5.6 II kit",
+      "manufacturer_raw": "OM Digital Solutions",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Right%20Front%20Body%20Black%20OM-5-II%2014-150mm%20Lens%20Jul26%20A7CR%2011368-71%20zsp.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": [
+        "OM System OM-5 Mark II + M.Zuiko Digital ED 14-150mm F4.0-5.6 II kit"
+      ]
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141978582",
+      "label_raw": "Rally Camera",
+      "manufacturer_raw": "Logitech",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141978582",
+      "label_raw": "Rally Camera",
+      "manufacturer_raw": "Logitech for Business",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141869448",
+      "label_raw": "Q141869448",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141869544",
+      "label_raw": "Q141869544",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141869567",
+      "label_raw": "Q141869567",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141869601",
+      "label_raw": "Q141869601",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141869612",
+      "label_raw": "Q141869612",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141869717",
+      "label_raw": "Q141869717",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141869821",
+      "label_raw": "Q141869821",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141869858",
+      "label_raw": "Q141869858",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q142382893",
+      "label_raw": "Leica II",
+      "manufacturer_raw": "Leica Camera",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Leica-II-Camera-1932%20cropped.jpg",
       "release_date": null,
       "mount_raw": null,
       "aliases_raw": []

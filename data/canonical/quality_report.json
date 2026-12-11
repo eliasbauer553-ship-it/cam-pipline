@@ -5,8 +5,8 @@
     "mittel": 279,
     "niedrig": 138
   },
-  "avg_completeness": 0.784,
-  "records_missing_image": 950,
+  "avg_completeness": 0.785,
+  "records_missing_image": 940,
   "records_with_conflicts": 55,
   "records_single_source": 1053,
   "by_entity_type": {
@@ -17,8 +17,8 @@
         "mittel": 279,
         "niedrig": 138
       },
-      "avg_completeness": 0.442,
-      "records_missing_image": 279,
+      "avg_completeness": 0.444,
+      "records_missing_image": 269,
       "records_with_conflicts": 23,
       "records_single_source": 404
     },

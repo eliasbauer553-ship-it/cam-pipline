@@ -1,8 +1,732 @@
 {
   "source": "wikidata",
-  "fetched_at": "2026-12-10T18-23-01Z",
+  "fetched_at": "2026-12-11T19-42-35Z",
   "record_count": 286,
   "records": [
+    {
+      "_source": "wikidata",
+      "qid": "Q1937487",
+      "label_raw": "Minolta X-1",
+      "manufacturer_raw": "Minolta",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Minolta%20XM%20img%201822.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": [
+        "Minolta XM Motor",
+        "Minolta XK Motor",
+        "Minolta XK",
+        "Minolta X-1 Motor",
+        "Minolta X-1"
+      ]
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q2944281",
+      "label_raw": "Q2944281",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q3109375",
+      "label_raw": "Glyphoscopes",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q3229142",
+      "label_raw": "Q3229142",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q3341817",
+      "label_raw": "Q3341817",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q3407411",
+      "label_raw": "Q3407411",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q4652863",
+      "label_raw": "AN/PAS-13",
+      "manufacturer_raw": "BAE Systems",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/PAS-13%28V%291%20Light%20Weapon%20Thermal%20Sight%20%28LWTS%29.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q4652863",
+      "label_raw": "AN/PAS-13",
+      "manufacturer_raw": "DRS Technologies",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/PAS-13%28V%291%20Light%20Weapon%20Thermal%20Sight%20%28LWTS%29.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q4652863",
+      "label_raw": "AN/PAS-13",
+      "manufacturer_raw": "L3Harris Technologies",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/PAS-13%28V%291%20Light%20Weapon%20Thermal%20Sight%20%28LWTS%29.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q4652863",
+      "label_raw": "AN/PAS-13",
+      "manufacturer_raw": "RTX",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/PAS-13%28V%291%20Light%20Weapon%20Thermal%20Sight%20%28LWTS%29.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q5967717",
+      "label_raw": "I-Zone",
+      "manufacturer_raw": "Polaroid Corporation",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Polaroid%20i-Zone%20instant%20camera%20and%20film%20cartridge.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q7824788",
+      "label_raw": "Topcon RE-Super",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Topcon%20RE-Super.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": [
+        "Beseler Topcon Super D"
+      ]
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q11352130",
+      "label_raw": "Vest Pocket Kodak",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q25377413",
+      "label_raw": "Q25377413",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q28403383",
+      "label_raw": "Polaroid Palette",
+      "manufacturer_raw": "Polaroid",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/2015-05%20Polaroid%20P.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q30018217",
+      "label_raw": "Logitech Pocket Digital-Musée Bolo",
+      "manufacturer_raw": "Logitech",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Logitech%20Pocket%20Digital-P4191208-black.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q65719563",
+      "label_raw": "Hasselblad 500 EL, 1968 - Musée Nicéphore Niépce",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Hasselblad%20500%20EL%2C%201968%2C%20identical%20to%20that%20used%20on%20Apollo%2011%20mission%20to%20moon%20-%20Mus%C3%A9e%20Nic%C3%A9phore%20Ni%C3%A9pce%20-%20DSC06009.JPG",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q97368020",
+      "label_raw": "Q97368020",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q112272886",
+      "label_raw": "AN/PAS-35",
+      "manufacturer_raw": "Leonardo DRS",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/AN%20PAS-35%20closeup.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": [
+        "FWS-I"
+      ]
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q112272910",
+      "label_raw": "AN/PAS-36",
+      "manufacturer_raw": "BAE Systems",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/BAE%20FWS-I%20mounted%20on%20M4.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": [
+        "FWS-I"
+      ]
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q114740479",
+      "label_raw": "Kerfuś",
+      "manufacturer_raw": "Pudu Robotics",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Zdj%C4%99cie%20Kerfusia%20%28crop%29.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q125888712",
+      "label_raw": "Kodak instant camera",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q126718557",
+      "label_raw": "PENTAX 17",
+      "manufacturer_raw": "Ricoh",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/PENTAX%2017%3B%20October%202024%20%2802%29.jpg",
+      "release_date": "2024-07-12T00:00:00Z",
+      "mount_raw": null,
+      "aliases_raw": [
+        "Pentax 17"
+      ]
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q128904237",
+      "label_raw": "Panasonic SDR-S26",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Panasonic%20SDR-S26.png",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q131639364",
+      "label_raw": "JVC GR-D870",
+      "manufacturer_raw": "JVC",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q134591754",
+      "label_raw": "Panasonic AG-HPX371 E",
+      "manufacturer_raw": "Panasonic Holdings Corporation",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Panasonic%20AG-HPX371%20E%20Bild%203.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q136826009",
+      "label_raw": "Q136826009",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q137194867",
+      "label_raw": "Autokon",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Autokon%201000DE.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q137910605",
+      "label_raw": "Polaroid 600 series",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q139935617",
+      "label_raw": "BUSHNELL BS368",
+      "manufacturer_raw": "Bushnell Corporation",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q140353010",
+      "label_raw": "JVC GR-D200",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q140646615",
+      "label_raw": "Bolyguard SG2060-K",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Peuple-Loup-2018-04-kit-boly.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141866506",
+      "label_raw": "Q141866506",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141866507",
+      "label_raw": "Q141866507",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141866518",
+      "label_raw": "Q141866518",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141866517",
+      "label_raw": "Q141866517",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141866544",
+      "label_raw": "Q141866544",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141866741",
+      "label_raw": "Q141866741",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141866774",
+      "label_raw": "Q141866774",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141866776",
+      "label_raw": "Q141866776",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141866794",
+      "label_raw": "Q141866794",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141866796",
+      "label_raw": "Q141866796",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141866846",
+      "label_raw": "Q141866846",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141866848",
+      "label_raw": "Q141866848",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141866858",
+      "label_raw": "Q141866858",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141866861",
+      "label_raw": "Q141866861",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141866866",
+      "label_raw": "Q141866866",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141866867",
+      "label_raw": "Q141866867",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141866871",
+      "label_raw": "Q141866871",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141866874",
+      "label_raw": "Q141866874",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141866879",
+      "label_raw": "Q141866879",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141866961",
+      "label_raw": "Q141866961",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141867971",
+      "label_raw": "Q141867971",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141868203",
+      "label_raw": "Q141868203",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141868279",
+      "label_raw": "Q141868279",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141868376",
+      "label_raw": "Q141868376",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141868411",
+      "label_raw": "Q141868411",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141868423",
+      "label_raw": "Q141868423",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141868495",
+      "label_raw": "Q141868495",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141868551",
+      "label_raw": "Q141868551",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141868631",
+      "label_raw": "Q141868631",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141868986",
+      "label_raw": "Q141868986",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141868990",
+      "label_raw": "Q141868990",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141869448",
+      "label_raw": "Q141869448",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141869544",
+      "label_raw": "Q141869544",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141869567",
+      "label_raw": "Q141869567",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141869601",
+      "label_raw": "Q141869601",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141869612",
+      "label_raw": "Q141869612",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141869717",
+      "label_raw": "Q141869717",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141869821",
+      "label_raw": "Q141869821",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141869858",
+      "label_raw": "Q141869858",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
     {
       "_source": "wikidata",
       "qid": "Q205910",
@@ -113,6 +837,18 @@
     },
     {
       "_source": "wikidata",
+      "qid": "Q1087529",
+      "label_raw": "Chromagraph DC 300",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Fotothek%20df%20n-35%200000052%20Facharbeiter%20f%C3%BCr%20Reproduktionstechnik.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": [
+        "Chromagraph"
+      ]
+    },
+    {
+      "_source": "wikidata",
       "qid": "Q1151772",
       "label_raw": "Xbox Live Vision",
       "manufacturer_raw": "Microsoft",
@@ -133,6 +869,16 @@
         "large format camera",
         "Großbild"
       ]
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q1599778",
+      "label_raw": "Nikon Coolscan 5000 ED",
+      "manufacturer_raw": "Nikon",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Nikon%20Coolscan%20SF210.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
     },
     {
       "_source": "wikidata",
@@ -185,6 +931,16 @@
         "Mid-Infrared Instrument",
         "Mid Infrared Instrument"
       ]
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q2107651",
+      "label_raw": "Praktica LTL2",
+      "manufacturer_raw": "Pentacon",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Praktica%20LTL%202.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
     },
     {
       "_source": "wikidata",
@@ -277,6 +1033,19 @@
       "release_date": null,
       "mount_raw": null,
       "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q5192552",
+      "label_raw": "CueCat",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/CueCat%20barcode%20scanner.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": [
+        ":CueCat",
+        ":C"
+      ]
     },
     {
       "_source": "wikidata",
@@ -538,16 +1307,6 @@
     },
     {
       "_source": "wikidata",
-      "qid": "Q30018217",
-      "label_raw": "Logitech Pocket Digital-Musée Bolo",
-      "manufacturer_raw": "Logitech",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Logitech%20Pocket%20Digital-P4191208-black.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
       "qid": "Q30020217",
       "label_raw": "Logitech ScanMan Color-Musée Bolo",
       "manufacturer_raw": "Logitech",
@@ -572,6 +1331,26 @@
       "label_raw": "Logitech QuickCam Traveller-Musée Bolo",
       "manufacturer_raw": null,
       "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Logitech%20QuickCam%20Traveller-P4191212-black.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q30032251",
+      "label_raw": "Logitech QuickCam-Musée Bolo",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Logitech%20QuickCam-P4191210-black.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q30032370",
+      "label_raw": "Logitech VideoMan-Musée Bolo",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Logitech%20VideoMan-P4191214-white.jpg",
       "release_date": null,
       "mount_raw": null,
       "aliases_raw": []
@@ -664,6 +1443,16 @@
     },
     {
       "_source": "wikidata",
+      "qid": "Q55205616",
+      "label_raw": "Photo-revolver-CNAM 16477",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Photo-revolver-CNAM%2016477-IMG%205218-gradient.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
       "qid": "Q55205985",
       "label_raw": "Chronophotographic gun-CnAM 16955",
       "manufacturer_raw": null,
@@ -678,6 +1467,16 @@
       "label_raw": "OPL Foca",
       "manufacturer_raw": "Optique & Précision de Levallois",
       "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Foca-CNAM%2043090-IMG%205270-gradient.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q55221073",
+      "label_raw": "Kodak F3 DCS-CnAM 43706",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Kodak%20DCS-CnAM%2043706-IMG%205344-gradient.jpg",
       "release_date": null,
       "mount_raw": null,
       "aliases_raw": []
@@ -701,6 +1500,40 @@
       "release_date": null,
       "mount_raw": null,
       "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q55380096",
+      "label_raw": "Photographic hat-CNAM 43936",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Photographic%20hat-CNAM%2043936-IMG%205234-gradient.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q55380346",
+      "label_raw": "Photo-Tie",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Photo-Tie-CNAM%2016900-IMG%205222-gradient.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": [
+        "Photo-Tie-CNAM 16900"
+      ]
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q55389445",
+      "label_raw": "Secret camera",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Secret%20camera-CNAM%2016896-IMG%205229-gradient.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": [
+        "Secret camera-CNAM 16896"
+      ]
     },
     {
       "_source": "wikidata",
@@ -728,6 +1561,16 @@
     },
     {
       "_source": "wikidata",
+      "qid": "Q55399326",
+      "label_raw": "Photo album camera-CNAM 16483",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Photo%20album%20camera-CNAM%2016483-IMG%205238-gradient.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
       "qid": "Q55399415",
       "label_raw": "Kodak Disc 4000",
       "manufacturer_raw": null,
@@ -747,6 +1590,18 @@
       "release_date": null,
       "mount_raw": null,
       "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q55401669",
+      "label_raw": "Super Eljy-CnAM 40831",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Super%20Eljy-CnAM%2040831-IMG%205266-gradient.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": [
+        "\"Super Eljy\" camera, circa 1937"
+      ]
     },
     {
       "_source": "wikidata",
@@ -784,144 +1639,8 @@
     },
     {
       "_source": "wikidata",
-      "qid": "Q65238192",
-      "label_raw": "Olympus OM-D E-M1 Mark II",
-      "manufacturer_raw": "Olympus Corporation",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q65534648",
-      "label_raw": "Terrain Mapping Camera",
-      "manufacturer_raw": "Indian Space Research Organisation",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q65534657",
-      "label_raw": "Hyper Spectral Imager",
-      "manufacturer_raw": "Indian Space Research Organisation",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": [
-        "HySI"
-      ]
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q65548876",
-      "label_raw": "Terrain Mapping Camera-2",
-      "manufacturer_raw": "Space Applications Centre",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q65548936",
-      "label_raw": "Orbiter High Resolution Camera",
-      "manufacturer_raw": "Space Applications Centre",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": [
-        "OHRC"
-      ]
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q73170415",
-      "label_raw": "Agfa Click",
-      "manufacturer_raw": "Agfa-Gevaert",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Agfa%20Click%20BW%201.JPG",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q92911468",
-      "label_raw": "Sagem Osiris",
-      "manufacturer_raw": "SAGEM",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/74%2B53%20German%20Army%20Eurocopter%20EC%20665%20Tiger%20Osiris%20Mast%20ILA%20Berlin%202016%2008.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q95679135",
-      "label_raw": "Genius Scan",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q96609939",
-      "label_raw": "Stölma",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q97365384",
-      "label_raw": "Akeley motion picture camera",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Patent%20for%20Akeley%20Motion%20Picture%20Camera%2C%201915.png",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q105973037",
-      "label_raw": "Fujifilm Instax Wide 300",
-      "manufacturer_raw": "Fujifilm Corporation",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/FujifilmInstaxWide300March52019.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q106317933",
-      "label_raw": "fish doorbell",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q107025730",
-      "label_raw": "High Resolution Camera",
-      "manufacturer_raw": "Smithsonian Astrophysical Observatory",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Chandra%20X-ray%20space%20observatory%20-%20HRCbox-150.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": [
-        "HRC"
-      ]
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q107482360",
-      "label_raw": "Cameras for All-Sky Surveillance",
+      "qid": "Q117477693",
+      "label_raw": "Canon EOS Rebel GII",
       "manufacturer_raw": null,
       "image_url": null,
       "release_date": null,
@@ -1287,6 +2006,30 @@
     },
     {
       "_source": "wikidata",
+      "qid": "Q55394478",
+      "label_raw": "Sony CCD-V8AF camcorder",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Sony%20CCD-V8AF%20camcorder-CnAM%2043583-IMG%205358-gradient.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": [
+        "Sony CCD-V8AF camcorder-CnAM 43583"
+      ]
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q55400902",
+      "label_raw": "Sony DCR-PC7E camcorder",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Sony%20DVD%20DCR-PC7E%20camcorder-CnAM%2043799-IMG%205360-gradient.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": [
+        "Sony DCR-PC7E camcorder-CnAM 43799"
+      ]
+    },
+    {
+      "_source": "wikidata",
       "qid": "Q55401034",
       "label_raw": "JVC GR C1S camcorder",
       "manufacturer_raw": null,
@@ -1581,10 +2324,30 @@
     },
     {
       "_source": "wikidata",
+      "qid": "Q123900175",
+      "label_raw": "Pouva Start",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
       "qid": "Q124606152",
       "label_raw": "Minolta camera",
       "manufacturer_raw": null,
       "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q124609089",
+      "label_raw": "Hasselblad 500 EL/M at Cité de l'Espace",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Hasselblad%20500%20EL-M%20at%20Cit%C3%A9%20de%20l%C2%B4Espace-IMG%201776.jpg",
       "release_date": null,
       "mount_raw": null,
       "aliases_raw": []
@@ -1613,9 +2376,9 @@
     },
     {
       "_source": "wikidata",
-      "qid": "Q125876801",
-      "label_raw": "Q125876801",
-      "manufacturer_raw": "Leica Camera",
+      "qid": "Q65238192",
+      "label_raw": "Olympus OM-D E-M1 Mark II",
+      "manufacturer_raw": "Olympus Corporation",
       "image_url": null,
       "release_date": null,
       "mount_raw": null,
@@ -1623,9 +2386,9 @@
     },
     {
       "_source": "wikidata",
-      "qid": "Q126279480",
-      "label_raw": "Concealed Vest Camera",
-      "manufacturer_raw": null,
+      "qid": "Q65534648",
+      "label_raw": "Terrain Mapping Camera",
+      "manufacturer_raw": "Indian Space Research Organisation",
       "image_url": null,
       "release_date": null,
       "mount_raw": null,
@@ -1633,34 +2396,197 @@
     },
     {
       "_source": "wikidata",
-      "qid": "Q127605195",
-      "label_raw": "AFA 39 aerial camera (Russia)",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Russian%20AFA%2039%20aerial%20camera%20with%20URAN%20lens%20-%2027%3B%202.5%20-%2010cm%3B%20used%20on%20MIG17F%3B%20MIG-19%3B%20MIG-21%3B%20Mil%20Mi-8%3B%20and%20others.jpg",
+      "qid": "Q65534657",
+      "label_raw": "Hyper Spectral Imager",
+      "manufacturer_raw": "Indian Space Research Organisation",
+      "image_url": null,
       "release_date": null,
       "mount_raw": null,
       "aliases_raw": [
-        "AFA 39",
-        "AFA 39"
+        "HySI"
       ]
     },
     {
       "_source": "wikidata",
-      "qid": "Q130562349",
-      "label_raw": "Polaroid 35mm AF",
-      "manufacturer_raw": "Polaroid Corporation",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Polaroid%2035mm%20AF%20camera.jpg",
+      "qid": "Q65548876",
+      "label_raw": "Terrain Mapping Camera-2",
+      "manufacturer_raw": "Space Applications Centre",
+      "image_url": null,
       "release_date": null,
       "mount_raw": null,
       "aliases_raw": []
     },
     {
       "_source": "wikidata",
-      "qid": "Q130573397",
-      "label_raw": "Fujifilm X-M5",
+      "qid": "Q65548936",
+      "label_raw": "Orbiter High Resolution Camera",
+      "manufacturer_raw": "Space Applications Centre",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": [
+        "OHRC"
+      ]
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q73170415",
+      "label_raw": "Agfa Click",
+      "manufacturer_raw": "Agfa-Gevaert",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Agfa%20Click%20BW%201.JPG",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q92911468",
+      "label_raw": "Sagem Osiris",
+      "manufacturer_raw": "SAGEM",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/74%2B53%20German%20Army%20Eurocopter%20EC%20665%20Tiger%20Osiris%20Mast%20ILA%20Berlin%202016%2008.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q95679135",
+      "label_raw": "Genius Scan",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q96609939",
+      "label_raw": "Stölma",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q97365384",
+      "label_raw": "Akeley motion picture camera",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Patent%20for%20Akeley%20Motion%20Picture%20Camera%2C%201915.png",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q99753406",
+      "label_raw": "Nikon Coolscan V ED",
+      "manufacturer_raw": "Nikon",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q104924183",
+      "label_raw": "\"Photo-notebook\" camera by Rudolph Krügener, 1888",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20des%20Arts%20et%20M%C3%A9tiers%20-%20Appareil%20photographique%20dit%20%C2%ABPhoto-Carnet%C2%BB%20de%20Rudolph%20Kr%C3%BCgener%2C%201888.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q105064616",
+      "label_raw": "\"Stylophot Luxe\" camera, circa 1950",
+      "manufacturer_raw": "Secam",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Stylophot%20by%20Secam%20-%20CnAM%2043089.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q105064706",
+      "label_raw": "Steineck ABC",
+      "manufacturer_raw": "Steineck Camera Werk",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Steineck%20ABC%20-%20CnAM%2043910.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q105427392",
+      "label_raw": "The Kombi",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Le%20Kombi%20by%20Alfred%20Kemper%2C%201892%20-%20CnAM%2013254-8.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q105427567",
+      "label_raw": "Le Franceville",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Le%20Franceville%2C%201907%20-%20CnAM%2018824.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q105973037",
+      "label_raw": "Fujifilm Instax Wide 300",
       "manufacturer_raw": "Fujifilm Corporation",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Fujifilm%20X-M5%2018%20oct%202024a.jpg",
-      "release_date": "2024-11-01T00:00:00Z",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/FujifilmInstaxWide300March52019.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q106317933",
+      "label_raw": "fish doorbell",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q106713151",
+      "label_raw": "CodeCheck app",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q107025730",
+      "label_raw": "High Resolution Camera",
+      "manufacturer_raw": "Smithsonian Astrophysical Observatory",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Chandra%20X-ray%20space%20observatory%20-%20HRCbox-150.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": [
+        "HRC"
+      ]
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q107482360",
+      "label_raw": "Cameras for All-Sky Surveillance",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
       "mount_raw": null,
       "aliases_raw": []
     },
@@ -1680,6 +2606,16 @@
       "label_raw": "Red Epic",
       "manufacturer_raw": "Red Digital Cinema Camera Company",
       "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q113150234",
+      "label_raw": "Steineck ABC spy camera",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Steineck%20ABC%20CNAM-IMG%200552.jpg",
       "release_date": null,
       "mount_raw": null,
       "aliases_raw": []
@@ -1729,16 +2665,6 @@
       "qid": "Q117464053",
       "label_raw": "Q117464053",
       "manufacturer_raw": "Ferrania Technologies S.p.A",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q117477693",
-      "label_raw": "Canon EOS Rebel GII",
-      "manufacturer_raw": null,
       "image_url": null,
       "release_date": null,
       "mount_raw": null,
@@ -1808,9 +2734,71 @@
     },
     {
       "_source": "wikidata",
+      "qid": "Q124849199",
+      "label_raw": "Waistline",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": [
+        "waistline calorie tracker"
+      ]
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q127445131",
+      "label_raw": "Q127445131",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
       "qid": "Q129070692",
       "label_raw": "FogCam",
       "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q130478508",
+      "label_raw": "Rolleiflex SLX",
+      "manufacturer_raw": "Rollei",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Rollei%20SLX%20open.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q130535671",
+      "label_raw": "Rolleiflex 6000 System",
+      "manufacturer_raw": "Rollei",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Rolleiflex-6008-2-rr.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q131675054",
+      "label_raw": "Q131675054",
+      "manufacturer_raw": "Konica Minolta",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q131675150",
+      "label_raw": "Q131675150",
+      "manufacturer_raw": "Minolta",
       "image_url": null,
       "release_date": null,
       "mount_raw": null,
@@ -1841,8 +2829,28 @@
     },
     {
       "_source": "wikidata",
-      "qid": "Q136826009",
-      "label_raw": "Q136826009",
+      "qid": "Q139730875",
+      "label_raw": "Praktina",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/K-W%20Praktina%20FX%20%2813830459144%29.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q125876801",
+      "label_raw": "Q125876801",
+      "manufacturer_raw": "Leica Camera",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q126279480",
+      "label_raw": "Concealed Vest Camera",
       "manufacturer_raw": null,
       "image_url": null,
       "release_date": null,
@@ -1851,31 +2859,34 @@
     },
     {
       "_source": "wikidata",
-      "qid": "Q137194867",
-      "label_raw": "Autokon",
+      "qid": "Q127605195",
+      "label_raw": "AFA 39 aerial camera (Russia)",
       "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Autokon%201000DE.jpg",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Russian%20AFA%2039%20aerial%20camera%20with%20URAN%20lens%20-%2027%3B%202.5%20-%2010cm%3B%20used%20on%20MIG17F%3B%20MIG-19%3B%20MIG-21%3B%20Mil%20Mi-8%3B%20and%20others.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": [
+        "AFA 39",
+        "AFA 39"
+      ]
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q130562349",
+      "label_raw": "Polaroid 35mm AF",
+      "manufacturer_raw": "Polaroid Corporation",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Polaroid%2035mm%20AF%20camera.jpg",
       "release_date": null,
       "mount_raw": null,
       "aliases_raw": []
     },
     {
       "_source": "wikidata",
-      "qid": "Q139935617",
-      "label_raw": "BUSHNELL BS368",
-      "manufacturer_raw": "Bushnell Corporation",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q140646615",
-      "label_raw": "Bolyguard SG2060-K",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Peuple-Loup-2018-04-kit-boly.jpg",
-      "release_date": null,
+      "qid": "Q130573397",
+      "label_raw": "Fujifilm X-M5",
+      "manufacturer_raw": "Fujifilm Corporation",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Fujifilm%20X-M5%2018%20oct%202024a.jpg",
+      "release_date": "2024-11-01T00:00:00Z",
       "mount_raw": null,
       "aliases_raw": []
     },
@@ -2037,1021 +3048,10 @@
     },
     {
       "_source": "wikidata",
-      "qid": "Q141869567",
-      "label_raw": "Q141869567",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141869601",
-      "label_raw": "Q141869601",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141869612",
-      "label_raw": "Q141869612",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141869717",
-      "label_raw": "Q141869717",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141869821",
-      "label_raw": "Q141869821",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141869858",
-      "label_raw": "Q141869858",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
       "qid": "Q142382893",
       "label_raw": "Leica II",
       "manufacturer_raw": "Leica Camera",
       "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Leica-II-Camera-1932%20cropped.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q1087529",
-      "label_raw": "Chromagraph DC 300",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Fotothek%20df%20n-35%200000052%20Facharbeiter%20f%C3%BCr%20Reproduktionstechnik.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": [
-        "Chromagraph"
-      ]
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q1599778",
-      "label_raw": "Nikon Coolscan 5000 ED",
-      "manufacturer_raw": "Nikon",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Nikon%20Coolscan%20SF210.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q1937487",
-      "label_raw": "Minolta X-1",
-      "manufacturer_raw": "Minolta",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Minolta%20XM%20img%201822.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": [
-        "Minolta XM Motor",
-        "Minolta XK Motor",
-        "Minolta XK",
-        "Minolta X-1 Motor",
-        "Minolta X-1"
-      ]
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q2107651",
-      "label_raw": "Praktica LTL2",
-      "manufacturer_raw": "Pentacon",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Praktica%20LTL%202.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q2944281",
-      "label_raw": "Q2944281",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q3109375",
-      "label_raw": "Glyphoscopes",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q3229142",
-      "label_raw": "Q3229142",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q3341817",
-      "label_raw": "Q3341817",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q3407411",
-      "label_raw": "Q3407411",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q4652863",
-      "label_raw": "AN/PAS-13",
-      "manufacturer_raw": "BAE Systems",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/PAS-13%28V%291%20Light%20Weapon%20Thermal%20Sight%20%28LWTS%29.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q4652863",
-      "label_raw": "AN/PAS-13",
-      "manufacturer_raw": "DRS Technologies",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/PAS-13%28V%291%20Light%20Weapon%20Thermal%20Sight%20%28LWTS%29.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q4652863",
-      "label_raw": "AN/PAS-13",
-      "manufacturer_raw": "L3Harris Technologies",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/PAS-13%28V%291%20Light%20Weapon%20Thermal%20Sight%20%28LWTS%29.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q4652863",
-      "label_raw": "AN/PAS-13",
-      "manufacturer_raw": "RTX",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/PAS-13%28V%291%20Light%20Weapon%20Thermal%20Sight%20%28LWTS%29.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q5192552",
-      "label_raw": "CueCat",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/CueCat%20barcode%20scanner.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": [
-        ":CueCat",
-        ":C"
-      ]
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q5967717",
-      "label_raw": "I-Zone",
-      "manufacturer_raw": "Polaroid Corporation",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Polaroid%20i-Zone%20instant%20camera%20and%20film%20cartridge.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q7824788",
-      "label_raw": "Topcon RE-Super",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Topcon%20RE-Super.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": [
-        "Beseler Topcon Super D"
-      ]
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q11352130",
-      "label_raw": "Vest Pocket Kodak",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q25377413",
-      "label_raw": "Q25377413",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q28403383",
-      "label_raw": "Polaroid Palette",
-      "manufacturer_raw": "Q431361",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/2015-05%20Polaroid%20P.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q30032251",
-      "label_raw": "Logitech QuickCam-Musée Bolo",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Logitech%20QuickCam-P4191210-black.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q30032370",
-      "label_raw": "Logitech VideoMan-Musée Bolo",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Logitech%20VideoMan-P4191214-white.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q55205616",
-      "label_raw": "Photo-revolver-CNAM 16477",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Photo-revolver-CNAM%2016477-IMG%205218-gradient.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q55221073",
-      "label_raw": "Kodak F3 DCS-CnAM 43706",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Kodak%20DCS-CnAM%2043706-IMG%205344-gradient.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q55380096",
-      "label_raw": "Photographic hat-CNAM 43936",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Photographic%20hat-CNAM%2043936-IMG%205234-gradient.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q55380346",
-      "label_raw": "Photo-Tie",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Photo-Tie-CNAM%2016900-IMG%205222-gradient.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": [
-        "Photo-Tie-CNAM 16900"
-      ]
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q55389445",
-      "label_raw": "Secret camera",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Secret%20camera-CNAM%2016896-IMG%205229-gradient.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": [
-        "Secret camera-CNAM 16896"
-      ]
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q55394478",
-      "label_raw": "Sony CCD-V8AF camcorder",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Sony%20CCD-V8AF%20camcorder-CnAM%2043583-IMG%205358-gradient.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": [
-        "Sony CCD-V8AF camcorder-CnAM 43583"
-      ]
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q55399326",
-      "label_raw": "Photo album camera-CNAM 16483",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Photo%20album%20camera-CNAM%2016483-IMG%205238-gradient.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q55400902",
-      "label_raw": "Sony DCR-PC7E camcorder",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Sony%20DVD%20DCR-PC7E%20camcorder-CnAM%2043799-IMG%205360-gradient.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": [
-        "Sony DCR-PC7E camcorder-CnAM 43799"
-      ]
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q55401669",
-      "label_raw": "Super Eljy-CnAM 40831",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Super%20Eljy-CnAM%2040831-IMG%205266-gradient.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": [
-        "\"Super Eljy\" camera, circa 1937"
-      ]
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q65719563",
-      "label_raw": "Hasselblad 500 EL, 1968 - Musée Nicéphore Niépce",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Hasselblad%20500%20EL%2C%201968%2C%20identical%20to%20that%20used%20on%20Apollo%2011%20mission%20to%20moon%20-%20Mus%C3%A9e%20Nic%C3%A9phore%20Ni%C3%A9pce%20-%20DSC06009.JPG",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q97368020",
-      "label_raw": "Q97368020",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q99753406",
-      "label_raw": "Nikon Coolscan V ED",
-      "manufacturer_raw": "Nikon",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q104924183",
-      "label_raw": "\"Photo-notebook\" camera by Rudolph Krügener, 1888",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20des%20Arts%20et%20M%C3%A9tiers%20-%20Appareil%20photographique%20dit%20%C2%ABPhoto-Carnet%C2%BB%20de%20Rudolph%20Kr%C3%BCgener%2C%201888.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q105064616",
-      "label_raw": "\"Stylophot Luxe\" camera, circa 1950",
-      "manufacturer_raw": "Secam",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Stylophot%20by%20Secam%20-%20CnAM%2043089.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q105064706",
-      "label_raw": "Steineck ABC",
-      "manufacturer_raw": "Steineck Camera Werk",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Steineck%20ABC%20-%20CnAM%2043910.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q105427392",
-      "label_raw": "The Kombi",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Le%20Kombi%20by%20Alfred%20Kemper%2C%201892%20-%20CnAM%2013254-8.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q105427567",
-      "label_raw": "Le Franceville",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Le%20Franceville%2C%201907%20-%20CnAM%2018824.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q106713151",
-      "label_raw": "CodeCheck app",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q112272886",
-      "label_raw": "AN/PAS-35",
-      "manufacturer_raw": "Leonardo DRS",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/AN%20PAS-35%20closeup.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": [
-        "FWS-I"
-      ]
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q112272910",
-      "label_raw": "AN/PAS-36",
-      "manufacturer_raw": "BAE Systems",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/BAE%20FWS-I%20mounted%20on%20M4.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": [
-        "FWS-I"
-      ]
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q113150234",
-      "label_raw": "Steineck ABC spy camera",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Steineck%20ABC%20CNAM-IMG%200552.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q114740479",
-      "label_raw": "Kerfuś",
-      "manufacturer_raw": "Pudu Robotics",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Zdj%C4%99cie%20Kerfusia%20%28crop%29.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q123900175",
-      "label_raw": "Pouva Start",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q124609089",
-      "label_raw": "Hasselblad 500 EL/M at Cité de l'Espace",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Hasselblad%20500%20EL-M%20at%20Cit%C3%A9%20de%20l%C2%B4Espace-IMG%201776.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q124849199",
-      "label_raw": "Waistline",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": [
-        "waistline calorie tracker"
-      ]
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q125888712",
-      "label_raw": "Kodak instant camera",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q126718557",
-      "label_raw": "PENTAX 17",
-      "manufacturer_raw": "Ricoh",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/PENTAX%2017%3B%20October%202024%20%2802%29.jpg",
-      "release_date": "2024-07-12T00:00:00Z",
-      "mount_raw": null,
-      "aliases_raw": [
-        "Pentax 17"
-      ]
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q127445131",
-      "label_raw": "Q127445131",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q128904237",
-      "label_raw": "Panasonic SDR-S26",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Panasonic%20SDR-S26.png",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q130478508",
-      "label_raw": "Rolleiflex SLX",
-      "manufacturer_raw": "Rollei",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Rollei%20SLX%20open.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q130535671",
-      "label_raw": "Rolleiflex 6000 System",
-      "manufacturer_raw": "Rollei",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Rolleiflex-6008-2-rr.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q131639364",
-      "label_raw": "JVC GR-D870",
-      "manufacturer_raw": "JVC",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q131675054",
-      "label_raw": "Q131675054",
-      "manufacturer_raw": "Konica Minolta",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q131675150",
-      "label_raw": "Q131675150",
-      "manufacturer_raw": "Minolta",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q134591754",
-      "label_raw": "Panasonic AG-HPX371 E",
-      "manufacturer_raw": "Panasonic Holdings Corporation",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Panasonic%20AG-HPX371%20E%20Bild%203.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q137910605",
-      "label_raw": "Polaroid 600 series",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q139730875",
-      "label_raw": "Praktina",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/K-W%20Praktina%20FX%20%2813830459144%29.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q140353010",
-      "label_raw": "JVC GR-D200",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141866506",
-      "label_raw": "Q141866506",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141866507",
-      "label_raw": "Q141866507",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141866518",
-      "label_raw": "Q141866518",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141866517",
-      "label_raw": "Q141866517",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141866544",
-      "label_raw": "Q141866544",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141866741",
-      "label_raw": "Q141866741",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141866774",
-      "label_raw": "Q141866774",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141866776",
-      "label_raw": "Q141866776",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141866794",
-      "label_raw": "Q141866794",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141866796",
-      "label_raw": "Q141866796",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141866846",
-      "label_raw": "Q141866846",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141866848",
-      "label_raw": "Q141866848",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141866858",
-      "label_raw": "Q141866858",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141866861",
-      "label_raw": "Q141866861",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141866866",
-      "label_raw": "Q141866866",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141866867",
-      "label_raw": "Q141866867",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141866871",
-      "label_raw": "Q141866871",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141866874",
-      "label_raw": "Q141866874",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141866879",
-      "label_raw": "Q141866879",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141866961",
-      "label_raw": "Q141866961",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141867971",
-      "label_raw": "Q141867971",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141868203",
-      "label_raw": "Q141868203",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141868279",
-      "label_raw": "Q141868279",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141868376",
-      "label_raw": "Q141868376",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141868411",
-      "label_raw": "Q141868411",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141868423",
-      "label_raw": "Q141868423",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141868495",
-      "label_raw": "Q141868495",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141868551",
-      "label_raw": "Q141868551",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141868631",
-      "label_raw": "Q141868631",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141868986",
-      "label_raw": "Q141868986",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141868990",
-      "label_raw": "Q141868990",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141869448",
-      "label_raw": "Q141869448",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141869544",
-      "label_raw": "Q141869544",
-      "manufacturer_raw": null,
-      "image_url": null,
       "release_date": null,
       "mount_raw": null,
       "aliases_raw": []

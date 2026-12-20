@@ -1,6 +1,6 @@
 {
   "source": "wikidata",
-  "fetched_at": "2026-12-19T09-19-08Z",
+  "fetched_at": "2026-12-20T09-28-23Z",
   "record_count": 287,
   "records": [
     {
@@ -404,7 +404,7 @@
       "_source": "wikidata",
       "qid": "Q11313704",
       "label_raw": "Super Kodak 620",
-      "manufacturer_raw": "Kodak",
+      "manufacturer_raw": "Eastman Kodak",
       "image_url": null,
       "release_date": null,
       "mount_raw": null,
@@ -1277,40 +1277,6 @@
     },
     {
       "_source": "wikidata",
-      "qid": "Q55220370",
-      "label_raw": "Contax Ia-CnAM 43086",
-      "manufacturer_raw": "Contax",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Contax%20Ia-CnAM%2043086-IMG%205268-gradient.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q55394478",
-      "label_raw": "Sony CCD-V8AF camcorder",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Sony%20CCD-V8AF%20camcorder-CnAM%2043583-IMG%205358-gradient.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": [
-        "Sony CCD-V8AF camcorder-CnAM 43583"
-      ]
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q55400902",
-      "label_raw": "Sony DCR-PC7E camcorder",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Sony%20DVD%20DCR-PC7E%20camcorder-CnAM%2043799-IMG%205360-gradient.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": [
-        "Sony DCR-PC7E camcorder-CnAM 43799"
-      ]
-    },
-    {
-      "_source": "wikidata",
       "qid": "Q55401034",
       "label_raw": "JVC GR C1S camcorder",
       "manufacturer_raw": null,
@@ -1615,30 +1581,10 @@
     },
     {
       "_source": "wikidata",
-      "qid": "Q123900175",
-      "label_raw": "Pouva Start",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
       "qid": "Q124606152",
       "label_raw": "Minolta camera",
       "manufacturer_raw": null,
       "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q124609089",
-      "label_raw": "Hasselblad 500 EL/M at Cité de l'Espace",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Hasselblad%20500%20EL-M%20at%20Cit%C3%A9%20de%20l%C2%B4Espace-IMG%201776.jpg",
       "release_date": null,
       "mount_raw": null,
       "aliases_raw": []
@@ -1664,6 +1610,59 @@
       "aliases_raw": [
         "LROC"
       ]
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q125876801",
+      "label_raw": "Q125876801",
+      "manufacturer_raw": "Leica Camera",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q126279480",
+      "label_raw": "Concealed Vest Camera",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q127605195",
+      "label_raw": "AFA 39 aerial camera (Russia)",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Russian%20AFA%2039%20aerial%20camera%20with%20URAN%20lens%20-%2027%3B%202.5%20-%2010cm%3B%20used%20on%20MIG17F%3B%20MIG-19%3B%20MIG-21%3B%20Mil%20Mi-8%3B%20and%20others.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": [
+        "AFA 39",
+        "AFA 39"
+      ]
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q130562349",
+      "label_raw": "Polaroid 35mm AF",
+      "manufacturer_raw": "Polaroid Corporation",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Polaroid%2035mm%20AF%20camera.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q130573397",
+      "label_raw": "Fujifilm X-M5",
+      "manufacturer_raw": "Fujifilm Corporation",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Fujifilm%20X-M5%2018%20oct%202024a.jpg",
+      "release_date": "2024-11-01T00:00:00Z",
+      "mount_raw": null,
+      "aliases_raw": []
     },
     {
       "_source": "wikidata",
@@ -1930,6 +1929,16 @@
     },
     {
       "_source": "wikidata",
+      "qid": "Q55220370",
+      "label_raw": "Contax Ia-CnAM 43086",
+      "manufacturer_raw": "Contax",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Contax%20Ia-CnAM%2043086-IMG%205268-gradient.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
       "qid": "Q55221073",
       "label_raw": "Kodak F3 DCS-CnAM 43706",
       "manufacturer_raw": null,
@@ -1974,6 +1983,18 @@
     },
     {
       "_source": "wikidata",
+      "qid": "Q55394478",
+      "label_raw": "Sony CCD-V8AF camcorder",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Sony%20CCD-V8AF%20camcorder-CnAM%2043583-IMG%205358-gradient.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": [
+        "Sony CCD-V8AF camcorder-CnAM 43583"
+      ]
+    },
+    {
+      "_source": "wikidata",
       "qid": "Q55399326",
       "label_raw": "Photo album camera-CNAM 16483",
       "manufacturer_raw": null,
@@ -1981,6 +2002,18 @@
       "release_date": null,
       "mount_raw": null,
       "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q55400902",
+      "label_raw": "Sony DCR-PC7E camcorder",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Sony%20DVD%20DCR-PC7E%20camcorder-CnAM%2043799-IMG%205360-gradient.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": [
+        "Sony DCR-PC7E camcorder-CnAM 43799"
+      ]
     },
     {
       "_source": "wikidata",
@@ -2130,6 +2163,26 @@
     },
     {
       "_source": "wikidata",
+      "qid": "Q123900175",
+      "label_raw": "Pouva Start",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q124609089",
+      "label_raw": "Hasselblad 500 EL/M at Cité de l'Espace",
+      "manufacturer_raw": null,
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Hasselblad%20500%20EL-M%20at%20Cit%C3%A9%20de%20l%C2%B4Espace-IMG%201776.jpg",
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
       "qid": "Q124849199",
       "label_raw": "Waistline",
       "manufacturer_raw": null,
@@ -2261,6 +2314,47 @@
       "release_date": null,
       "mount_raw": null,
       "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q140010706",
+      "label_raw": "Panavision Millennium DXL",
+      "manufacturer_raw": "Panavision",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": [
+        "Millennium DXL",
+        "DXL"
+      ]
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q140010777",
+      "label_raw": "Panavision Millennium DXL2",
+      "manufacturer_raw": "Panavision",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": [
+        "Millennium DXL2",
+        "DXL2"
+      ]
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q140010820",
+      "label_raw": "Panavision Millennium DXL-M",
+      "manufacturer_raw": "Panavision",
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": [
+        "Millennium DXL-M",
+        "Millennium DXL M",
+        "DXL-M",
+        "DXL M"
+      ]
     },
     {
       "_source": "wikidata",
@@ -2504,136 +2598,6 @@
     },
     {
       "_source": "wikidata",
-      "qid": "Q141868376",
-      "label_raw": "Q141868376",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141868411",
-      "label_raw": "Q141868411",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141868423",
-      "label_raw": "Q141868423",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141868495",
-      "label_raw": "Q141868495",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141868551",
-      "label_raw": "Q141868551",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141868631",
-      "label_raw": "Q141868631",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141868986",
-      "label_raw": "Q141868986",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141868990",
-      "label_raw": "Q141868990",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141869448",
-      "label_raw": "Q141869448",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141869544",
-      "label_raw": "Q141869544",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141869567",
-      "label_raw": "Q141869567",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141869601",
-      "label_raw": "Q141869601",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q141869612",
-      "label_raw": "Q141869612",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
       "qid": "Q108329121",
       "label_raw": "Q108329121",
       "manufacturer_raw": null,
@@ -2819,59 +2783,6 @@
     },
     {
       "_source": "wikidata",
-      "qid": "Q125876801",
-      "label_raw": "Q125876801",
-      "manufacturer_raw": "Leica Camera",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q126279480",
-      "label_raw": "Concealed Vest Camera",
-      "manufacturer_raw": null,
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q127605195",
-      "label_raw": "AFA 39 aerial camera (Russia)",
-      "manufacturer_raw": null,
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Russian%20AFA%2039%20aerial%20camera%20with%20URAN%20lens%20-%2027%3B%202.5%20-%2010cm%3B%20used%20on%20MIG17F%3B%20MIG-19%3B%20MIG-21%3B%20Mil%20Mi-8%3B%20and%20others.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": [
-        "AFA 39",
-        "AFA 39"
-      ]
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q130562349",
-      "label_raw": "Polaroid 35mm AF",
-      "manufacturer_raw": "Polaroid Corporation",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Polaroid%2035mm%20AF%20camera.jpg",
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q130573397",
-      "label_raw": "Fujifilm X-M5",
-      "manufacturer_raw": "Fujifilm Corporation",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Fujifilm%20X-M5%2018%20oct%202024a.jpg",
-      "release_date": "2024-11-01T00:00:00Z",
-      "mount_raw": null,
-      "aliases_raw": []
-    },
-    {
-      "_source": "wikidata",
       "qid": "Q132525416",
       "label_raw": "Q132525416",
       "manufacturer_raw": null,
@@ -2955,47 +2866,6 @@
     },
     {
       "_source": "wikidata",
-      "qid": "Q140010706",
-      "label_raw": "Panavision Millennium DXL",
-      "manufacturer_raw": "Panavision",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": [
-        "Millennium DXL",
-        "DXL"
-      ]
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q140010777",
-      "label_raw": "Panavision Millennium DXL2",
-      "manufacturer_raw": "Panavision",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": [
-        "Millennium DXL2",
-        "DXL2"
-      ]
-    },
-    {
-      "_source": "wikidata",
-      "qid": "Q140010820",
-      "label_raw": "Panavision Millennium DXL-M",
-      "manufacturer_raw": "Panavision",
-      "image_url": null,
-      "release_date": null,
-      "mount_raw": null,
-      "aliases_raw": [
-        "Millennium DXL-M",
-        "Millennium DXL M",
-        "DXL-M",
-        "DXL M"
-      ]
-    },
-    {
-      "_source": "wikidata",
       "qid": "Q141154480",
       "label_raw": "OM System OM-5 Mark II + M.Zuiko 14-150mm F4.0-5.6 II kit",
       "manufacturer_raw": "OM Digital Solutions",
@@ -3028,10 +2898,130 @@
     },
     {
       "_source": "wikidata",
-      "qid": "Q142382893",
-      "label_raw": "Leica II",
-      "manufacturer_raw": "Leica Camera",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Leica-II-Camera-1932%20cropped.jpg",
+      "qid": "Q141868376",
+      "label_raw": "Q141868376",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141868411",
+      "label_raw": "Q141868411",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141868423",
+      "label_raw": "Q141868423",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141868495",
+      "label_raw": "Q141868495",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141868551",
+      "label_raw": "Q141868551",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141868631",
+      "label_raw": "Q141868631",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141868986",
+      "label_raw": "Q141868986",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141868990",
+      "label_raw": "Q141868990",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141869448",
+      "label_raw": "Q141869448",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141869544",
+      "label_raw": "Q141869544",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141869567",
+      "label_raw": "Q141869567",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141869601",
+      "label_raw": "Q141869601",
+      "manufacturer_raw": null,
+      "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q141869612",
+      "label_raw": "Q141869612",
+      "manufacturer_raw": null,
+      "image_url": null,
       "release_date": null,
       "mount_raw": null,
       "aliases_raw": []
@@ -3062,6 +3052,16 @@
       "label_raw": "Q141869858",
       "manufacturer_raw": null,
       "image_url": null,
+      "release_date": null,
+      "mount_raw": null,
+      "aliases_raw": []
+    },
+    {
+      "_source": "wikidata",
+      "qid": "Q142382893",
+      "label_raw": "Leica II",
+      "manufacturer_raw": "Leica Camera",
+      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Leica-II-Camera-1932%20cropped.jpg",
       "release_date": null,
       "mount_raw": null,
       "aliases_raw": []

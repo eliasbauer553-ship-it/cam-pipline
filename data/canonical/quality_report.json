@@ -2,11 +2,11 @@
   "total_records": 1132,
   "by_tier": {
     "hoch": 711,
-    "mittel": 281,
-    "niedrig": 140
+    "mittel": 282,
+    "niedrig": 139
   },
   "avg_completeness": 0.788,
-  "records_missing_image": 988,
+  "records_missing_image": 990,
   "records_with_conflicts": 55,
   "records_single_source": 1076,
   "by_entity_type": {
@@ -14,11 +14,11 @@
       "total_records": 429,
       "by_tier": {
         "hoch": 8,
-        "mittel": 281,
-        "niedrig": 140
+        "mittel": 282,
+        "niedrig": 139
       },
       "avg_completeness": 0.44,
-      "records_missing_image": 285,
+      "records_missing_image": 287,
       "records_with_conflicts": 23,
       "records_single_source": 405
     },

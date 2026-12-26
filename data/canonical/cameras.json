@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-25T10:47:19Z",
+  "generated_at": "2026-12-26T10:15:02Z",
   "pipeline_version": "1.1",
   "entity_type": "camera",
   "quality_report": {
     "total_records": 427,
     "by_tier": {
-      "hoch": 8,
-      "mittel": 282,
+      "hoch": 9,
+      "mittel": 281,
       "niedrig": 137
     },
-    "avg_completeness": 0.44,
-    "records_missing_image": 287,
+    "avg_completeness": 0.441,
+    "records_missing_image": 286,
     "records_with_conflicts": 23,
     "records_single_source": 403
   },
@@ -102,17 +102,18 @@
       "sensor_height_mm": 25.58,
       "resolution_w": 6560,
       "resolution_h": 3100,
-      "image_url": null,
-      "image_license_hint": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Village_de_Lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "image_license_hint": "CC BY-SA 4.0",
       "release_date": null,
       "sources": [
-        "camera_sensor_db"
+        "camera_sensor_db",
+        "wikimedia_commons"
       ],
       "match_confidence": 100.0,
-      "completeness_score": 0.7,
-      "quality_tier": "mittel",
+      "completeness_score": 0.8,
+      "quality_tier": "hoch",
       "quality_flags": [
-        "kein_bild",
+        "bild_via_wikimedia_fallback",
         "nur_eine_quelle"
       ]
     },
@@ -126,19 +127,18 @@
       "sensor_height_mm": 18.17,
       "resolution_w": 3424,
       "resolution_h": 2202,
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Village_de_Lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "image_license_hint": "CC BY-SA 4.0",
+      "image_url": null,
+      "image_license_hint": null,
       "release_date": "2025-01-13",
       "sources": [
         "camera_sensor_db",
-        "internet_archive",
-        "wikimedia_commons"
+        "internet_archive"
       ],
       "match_confidence": 100.0,
-      "completeness_score": 0.9,
+      "completeness_score": 0.8,
       "quality_tier": "hoch",
       "quality_flags": [
-        "bild_via_wikimedia_fallback",
+        "kein_bild",
         "datum_via_internet_archive_fallback",
         "feldkonflikte:model,canonical_name"
       ]
@@ -489,17 +489,18 @@
       "sensor_height_mm": 8.88,
       "resolution_w": null,
       "resolution_h": null,
-      "image_url": null,
-      "image_license_hint": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Blackmagic_Cinema_Camera_with_lens.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "image_license_hint": "CC BY-SA 3.0",
       "release_date": null,
       "sources": [
-        "camera_sensor_db"
+        "camera_sensor_db",
+        "wikimedia_commons"
       ],
       "match_confidence": 100.0,
-      "completeness_score": 0.5,
+      "completeness_score": 0.6,
       "quality_tier": "mittel",
       "quality_flags": [
-        "kein_bild",
+        "bild_via_wikimedia_fallback",
         "feldkonflikte:model,canonical_name,sensor_width_mm,sensor_height_mm"
       ]
     },
@@ -794,7 +795,7 @@
       ]
     },
     {
-      "id": "grp_01104",
+      "id": "grp_01108",
       "brand": "Bushnell Corporation",
       "model": "BUSHNELL BS368",
       "canonical_name": "Bushnell Corporation BUSHNELL BS368",
@@ -1590,7 +1591,7 @@
       ]
     },
     {
-      "id": "grp_01098",
+      "id": "grp_01102",
       "brand": "Concord",
       "model": "Le Clic LC17",
       "canonical_name": "Concord Le Clic LC17",
@@ -1614,7 +1615,7 @@
       ]
     },
     {
-      "id": "grp_01086",
+      "id": "grp_01066",
       "brand": "Contax",
       "model": "Ia-CnAM 43086",
       "canonical_name": "Contax Ia-CnAM 43086",
@@ -1961,7 +1962,7 @@
       ]
     },
     {
-      "id": "grp_01066",
+      "id": "grp_01067",
       "brand": "European Space Agency",
       "model": "PanCam",
       "canonical_name": "European Space Agency PanCam",
@@ -1986,7 +1987,7 @@
       ]
     },
     {
-      "id": "grp_01100",
+      "id": "grp_01104",
       "brand": "Ferrania Technologies S.P.A",
       "model": "Q117464053",
       "canonical_name": "Ferrania Technologies S.P.A Q117464053",
@@ -2083,7 +2084,7 @@
       ]
     },
     {
-      "id": "grp_00065",
+      "id": "grp_00067",
       "brand": "Fujifilm",
       "model": "Instax Wide 300",
       "canonical_name": "Fujifilm Instax Wide 300",
@@ -2107,7 +2108,7 @@
       ]
     },
     {
-      "id": "grp_00066",
+      "id": "grp_00065",
       "brand": "Fujifilm",
       "model": "QuickSnap",
       "canonical_name": "Fujifilm QuickSnap",
@@ -2157,7 +2158,7 @@
       ]
     },
     {
-      "id": "grp_00067",
+      "id": "grp_00066",
       "brand": "Fujifilm",
       "model": "X-M5",
       "canonical_name": "Fujifilm X-M5",
@@ -2207,7 +2208,7 @@
       ]
     },
     {
-      "id": "grp_01088",
+      "id": "grp_01087",
       "brand": "Gaumont",
       "model": "\"Stereo Block Notes\" stereoscopic camera - CnAM 16941",
       "canonical_name": "Gaumont \"Stereo Block Notes\" stereoscopic camera - CnAM 16941",
@@ -2231,7 +2232,7 @@
       ]
     },
     {
-      "id": "grp_01101",
+      "id": "grp_01105",
       "brand": "General Electric",
       "model": "PE-350",
       "canonical_name": "General Electric PE-350",
@@ -2617,7 +2618,7 @@
       ]
     },
     {
-      "id": "grp_01068",
+      "id": "grp_01069",
       "brand": "Indian Space Research Organisation",
       "model": "Hyper Spectral Imager",
       "canonical_name": "Indian Space Research Organisation Hyper Spectral Imager",
@@ -2642,7 +2643,7 @@
       ]
     },
     {
-      "id": "grp_01067",
+      "id": "grp_01068",
       "brand": "Indian Space Research Organisation",
       "model": "Terrain Mapping Camera",
       "canonical_name": "Indian Space Research Organisation Terrain Mapping Camera",
@@ -2886,7 +2887,7 @@
       ]
     },
     {
-      "id": "grp_01106",
+      "id": "grp_01097",
       "brand": "Leica Camera",
       "model": "Leica II",
       "canonical_name": "Leica Camera Leica II",
@@ -2910,7 +2911,7 @@
       ]
     },
     {
-      "id": "grp_01105",
+      "id": "grp_01096",
       "brand": "Leica Camera",
       "model": "Q125876801",
       "canonical_name": "Leica Camera Q125876801",
@@ -3081,7 +3082,7 @@
       ]
     },
     {
-      "id": "grp_01090",
+      "id": "grp_01089",
       "brand": "Malin Space Science Systems",
       "model": "Context Camera",
       "canonical_name": "Malin Space Science Systems Context Camera",
@@ -3106,7 +3107,7 @@
       ]
     },
     {
-      "id": "grp_01089",
+      "id": "grp_01088",
       "brand": "Malin Space Science Systems",
       "model": "ShadowCam",
       "canonical_name": "Malin Space Science Systems ShadowCam",
@@ -3276,7 +3277,7 @@
       ]
     },
     {
-      "id": "grp_01091",
+      "id": "grp_01090",
       "brand": "Netatmo",
       "model": "Presence Outdoor Camera",
       "canonical_name": "Netatmo Presence Outdoor Camera",
@@ -3300,7 +3301,7 @@
       ]
     },
     {
-      "id": "grp_01092",
+      "id": "grp_01091",
       "brand": "Netatmo",
       "model": "Welcome Smart Home Camera",
       "canonical_name": "Netatmo Welcome Smart Home Camera",
@@ -3678,7 +3679,7 @@
       ]
     },
     {
-      "id": "grp_01099",
+      "id": "grp_01103",
       "brand": "Officine Galileo",
       "model": "Q117464053",
       "canonical_name": "Officine Galileo Q117464053",
@@ -4345,7 +4346,7 @@
       ]
     },
     {
-      "id": "grp_01108",
+      "id": "grp_01099",
       "brand": "Polaroid Corporation",
       "model": "I-Zone",
       "canonical_name": "Polaroid Corporation I-Zone",
@@ -4369,7 +4370,7 @@
       ]
     },
     {
-      "id": "grp_01107",
+      "id": "grp_01098",
       "brand": "Polaroid Corporation",
       "model": "Polaroid 35mm AF",
       "canonical_name": "Polaroid Corporation Polaroid 35mm AF",
@@ -4393,7 +4394,7 @@
       ]
     },
     {
-      "id": "grp_01095",
+      "id": "grp_01094",
       "brand": "Praktica",
       "model": "DCZ 10.4",
       "canonical_name": "Praktica DCZ 10.4",
@@ -4801,7 +4802,7 @@
       ]
     },
     {
-      "id": "grp_01097",
+      "id": "grp_01101",
       "brand": "Red Digital Cinema Camera Company",
       "model": "Red Epic",
       "canonical_name": "Red Digital Cinema Camera Company Red Epic",
@@ -4850,7 +4851,7 @@
       ]
     },
     {
-      "id": "grp_01087",
+      "id": "grp_01086",
       "brand": "Ring",
       "model": "Always Home Cam",
       "canonical_name": "Ring Always Home Cam",
@@ -4971,7 +4972,7 @@
       ]
     },
     {
-      "id": "grp_01071",
+      "id": "grp_01072",
       "brand": "Sagem",
       "model": "Osiris",
       "canonical_name": "Sagem Osiris",
@@ -5019,7 +5020,7 @@
       ]
     },
     {
-      "id": "grp_01102",
+      "id": "grp_01106",
       "brand": "Seiko Epson",
       "model": "Epson Perfection V200 Photo",
       "canonical_name": "Seiko Epson Epson Perfection V200 Photo",
@@ -5044,7 +5045,7 @@
       ]
     },
     {
-      "id": "grp_01103",
+      "id": "grp_01107",
       "brand": "Seiko Epson",
       "model": "Epson Perfection V600 Photo",
       "canonical_name": "Seiko Epson Epson Perfection V600 Photo",
@@ -5069,7 +5070,7 @@
       ]
     },
     {
-      "id": "grp_01072",
+      "id": "grp_01100",
       "brand": "Smithsonian Astrophysical Observatory",
       "model": "High Resolution Camera",
       "canonical_name": "Smithsonian Astrophysical Observatory High Resolution Camera",
@@ -6248,7 +6249,7 @@
       ]
     },
     {
-      "id": "grp_01070",
+      "id": "grp_01071",
       "brand": "Space Applications Centre",
       "model": "Orbiter High Resolution Camera",
       "canonical_name": "Space Applications Centre Orbiter High Resolution Camera",
@@ -6273,7 +6274,7 @@
       ]
     },
     {
-      "id": "grp_01069",
+      "id": "grp_01070",
       "brand": "Space Applications Centre",
       "model": "Terrain Mapping Camera-2",
       "canonical_name": "Space Applications Centre Terrain Mapping Camera-2",
@@ -6346,7 +6347,7 @@
       ]
     },
     {
-      "id": "grp_00938",
+      "id": "grp_00935",
       "brand": "Unbekannt",
       "model": "\"Automatic stereoscopic camera\" by Auguste Adolphe Bertsch, 1860",
       "canonical_name": "Unbekannt \"Automatic stereoscopic camera\" by Auguste Adolphe Bertsch, 1860",
@@ -6370,7 +6371,7 @@
       ]
     },
     {
-      "id": "grp_00944",
+      "id": "grp_00941",
       "brand": "Unbekannt",
       "model": "\"Carmen\" camera, circa 1930",
       "canonical_name": "Unbekannt \"Carmen\" camera, circa 1930",
@@ -6394,7 +6395,7 @@
       ]
     },
     {
-      "id": "grp_00943",
+      "id": "grp_00940",
       "brand": "Unbekannt",
       "model": "\"Leica I (A)\" camera, 1926",
       "canonical_name": "Unbekannt \"Leica I (A)\" camera, 1926",
@@ -6442,7 +6443,7 @@
       ]
     },
     {
-      "id": "grp_00939",
+      "id": "grp_00936",
       "brand": "Unbekannt",
       "model": "\"Photosphère\" stereoscopic camera",
       "canonical_name": "Unbekannt \"Photosphère\" stereoscopic camera",
@@ -6466,7 +6467,7 @@
       ]
     },
     {
-      "id": "grp_00942",
+      "id": "grp_00939",
       "brand": "Unbekannt",
       "model": "\"Stérélux\" stereoscopic camera, circa 1920",
       "canonical_name": "Unbekannt \"Stérélux\" stereoscopic camera, circa 1920",
@@ -6490,7 +6491,7 @@
       ]
     },
     {
-      "id": "grp_00937",
+      "id": "grp_00934",
       "brand": "Unbekannt",
       "model": "\"Stéréo-Panoramique\" stereoscopic camera - CnAM 18454",
       "canonical_name": "Unbekannt \"Stéréo-Panoramique\" stereoscopic camera - CnAM 18454",
@@ -6514,7 +6515,7 @@
       ]
     },
     {
-      "id": "grp_00940",
+      "id": "grp_00937",
       "brand": "Unbekannt",
       "model": "\"Summum stereoscopic camera\" by Louis Leullier, 1925",
       "canonical_name": "Unbekannt \"Summum stereoscopic camera\" by Louis Leullier, 1925",
@@ -6538,7 +6539,7 @@
       ]
     },
     {
-      "id": "grp_00964",
+      "id": "grp_00950",
       "brand": "Unbekannt",
       "model": "AFA 39 aerial camera (Russia)",
       "canonical_name": "Unbekannt AFA 39 aerial camera (Russia)",
@@ -6562,7 +6563,7 @@
       ]
     },
     {
-      "id": "grp_00952",
+      "id": "grp_00947",
       "brand": "Unbekannt",
       "model": "Admira 8F",
       "canonical_name": "Unbekannt Admira 8F",
@@ -6611,7 +6612,7 @@
       ]
     },
     {
-      "id": "grp_00912",
+      "id": "grp_00915",
       "brand": "Unbekannt",
       "model": "Akeley motion picture camera",
       "canonical_name": "Unbekannt Akeley motion picture camera",
@@ -6635,7 +6636,7 @@
       ]
     },
     {
-      "id": "grp_00960",
+      "id": "grp_00963",
       "brand": "Unbekannt",
       "model": "Autokon",
       "canonical_name": "Unbekannt Autokon",
@@ -6708,7 +6709,7 @@
       ]
     },
     {
-      "id": "grp_00907",
+      "id": "grp_00908",
       "brand": "Unbekannt",
       "model": "Beaulieu 5008S-CnAM 43173",
       "canonical_name": "Unbekannt Beaulieu 5008S-CnAM 43173",
@@ -6732,7 +6733,7 @@
       ]
     },
     {
-      "id": "grp_00961",
+      "id": "grp_00964",
       "brand": "Unbekannt",
       "model": "Bolyguard SG2060-K",
       "canonical_name": "Unbekannt Bolyguard SG2060-K",
@@ -6780,7 +6781,7 @@
       ]
     },
     {
-      "id": "grp_00914",
+      "id": "grp_00952",
       "brand": "Unbekannt",
       "model": "Cameras for All-Sky Surveillance",
       "canonical_name": "Unbekannt Cameras for All-Sky Surveillance",
@@ -6805,7 +6806,7 @@
       ]
     },
     {
-      "id": "grp_00915",
+      "id": "grp_00956",
       "brand": "Unbekannt",
       "model": "Canon EOS Rebel GII",
       "canonical_name": "Unbekannt Canon EOS Rebel GII",
@@ -6878,7 +6879,7 @@
       ]
     },
     {
-      "id": "grp_00935",
+      "id": "grp_00932",
       "brand": "Unbekannt",
       "model": "Cinematograph-MHS 1676",
       "canonical_name": "Unbekannt Cinematograph-MHS 1676",
@@ -6927,7 +6928,7 @@
       ]
     },
     {
-      "id": "grp_00963",
+      "id": "grp_00949",
       "brand": "Unbekannt",
       "model": "Concealed Vest Camera",
       "canonical_name": "Unbekannt Concealed Vest Camera",
@@ -6952,7 +6953,7 @@
       ]
     },
     {
-      "id": "grp_00945",
+      "id": "grp_00942",
       "brand": "Unbekannt",
       "model": "Coral City Camera",
       "canonical_name": "Unbekannt Coral City Camera",
@@ -7000,7 +7001,7 @@
       ]
     },
     {
-      "id": "grp_00947",
+      "id": "grp_00944",
       "brand": "Unbekannt",
       "model": "Daguerreotype camera - CnAM 9553-7",
       "canonical_name": "Unbekannt Daguerreotype camera - CnAM 9553-7",
@@ -7098,7 +7099,7 @@
       ]
     },
     {
-      "id": "grp_00958",
+      "id": "grp_00961",
       "brand": "Unbekannt",
       "model": "FogCam",
       "canonical_name": "Unbekannt FogCam",
@@ -7123,7 +7124,7 @@
       ]
     },
     {
-      "id": "grp_00910",
+      "id": "grp_00913",
       "brand": "Unbekannt",
       "model": "Genius Scan",
       "canonical_name": "Unbekannt Genius Scan",
@@ -7197,7 +7198,7 @@
       ]
     },
     {
-      "id": "grp_00951",
+      "id": "grp_00959",
       "brand": "Unbekannt",
       "model": "Hasselblad 500 EL/M at Cité de l'Espace",
       "canonical_name": "Unbekannt Hasselblad 500 EL/M at Cité de l'Espace",
@@ -7296,7 +7297,7 @@
       ]
     },
     {
-      "id": "grp_00933",
+      "id": "grp_00910",
       "brand": "Unbekannt",
       "model": "JVC GR C1S camcorder",
       "canonical_name": "Unbekannt JVC GR C1S camcorder",
@@ -7370,7 +7371,7 @@
       ]
     },
     {
-      "id": "grp_00906",
+      "id": "grp_00907",
       "brand": "Unbekannt",
       "model": "Kodak Disc 4000",
       "canonical_name": "Unbekannt Kodak Disc 4000",
@@ -7418,7 +7419,7 @@
       ]
     },
     {
-      "id": "grp_00905",
+      "id": "grp_00906",
       "brand": "Unbekannt",
       "model": "Kodak Instamatic M2",
       "canonical_name": "Unbekannt Kodak Instamatic M2",
@@ -7467,7 +7468,7 @@
       ]
     },
     {
-      "id": "grp_00908",
+      "id": "grp_00911",
       "brand": "Unbekannt",
       "model": "Krasnogorsk",
       "canonical_name": "Unbekannt Krasnogorsk",
@@ -7564,7 +7565,7 @@
       ]
     },
     {
-      "id": "grp_00962",
+      "id": "grp_00948",
       "brand": "Unbekannt",
       "model": "Lunar Reconnaissance Orbiter Camera",
       "canonical_name": "Unbekannt Lunar Reconnaissance Orbiter Camera",
@@ -7612,7 +7613,7 @@
       ]
     },
     {
-      "id": "grp_00936",
+      "id": "grp_00933",
       "brand": "Unbekannt",
       "model": "Mandel Photo Postcard Machine",
       "canonical_name": "Unbekannt Mandel Photo Postcard Machine",
@@ -7636,7 +7637,7 @@
       ]
     },
     {
-      "id": "grp_00950",
+      "id": "grp_00946",
       "brand": "Unbekannt",
       "model": "Minolta camera",
       "canonical_name": "Unbekannt Minolta camera",
@@ -7978,7 +7979,7 @@
       ]
     },
     {
-      "id": "grp_00949",
+      "id": "grp_00958",
       "brand": "Unbekannt",
       "model": "Pouva Start",
       "canonical_name": "Unbekannt Pouva Start",
@@ -8027,7 +8028,7 @@
       ]
     },
     {
-      "id": "grp_00941",
+      "id": "grp_00938",
       "brand": "Unbekannt",
       "model": "Q105064193",
       "canonical_name": "Unbekannt Q105064193",
@@ -8075,7 +8076,7 @@
       ]
     },
     {
-      "id": "grp_00948",
+      "id": "grp_00945",
       "brand": "Unbekannt",
       "model": "Q119998294",
       "canonical_name": "Unbekannt Q119998294",
@@ -8174,7 +8175,7 @@
       ]
     },
     {
-      "id": "grp_00959",
+      "id": "grp_00962",
       "brand": "Unbekannt",
       "model": "Q136826009",
       "canonical_name": "Unbekannt Q136826009",
@@ -9348,7 +9349,7 @@
       ]
     },
     {
-      "id": "grp_00934",
+      "id": "grp_00931",
       "brand": "Unbekannt",
       "model": "Q78234631",
       "canonical_name": "Unbekannt Q78234631",
@@ -9472,7 +9473,7 @@
       ]
     },
     {
-      "id": "grp_00931",
+      "id": "grp_00905",
       "brand": "Unbekannt",
       "model": "Sony CCD-V8AF camcorder",
       "canonical_name": "Unbekannt Sony CCD-V8AF camcorder",
@@ -9496,7 +9497,7 @@
       ]
     },
     {
-      "id": "grp_00932",
+      "id": "grp_00909",
       "brand": "Unbekannt",
       "model": "Sony DCR-PC7E camcorder",
       "canonical_name": "Unbekannt Sony DCR-PC7E camcorder",
@@ -9544,7 +9545,7 @@
       ]
     },
     {
-      "id": "grp_00911",
+      "id": "grp_00914",
       "brand": "Unbekannt",
       "model": "Stölma",
       "canonical_name": "Unbekannt Stölma",
@@ -9643,7 +9644,7 @@
       ]
     },
     {
-      "id": "grp_00957",
+      "id": "grp_00960",
       "brand": "Unbekannt",
       "model": "TOPDON TC001",
       "canonical_name": "Unbekannt TOPDON TC001",
@@ -9715,7 +9716,7 @@
       ]
     },
     {
-      "id": "grp_00946",
+      "id": "grp_00943",
       "brand": "Unbekannt",
       "model": "Union-Theater",
       "canonical_name": "Unbekannt Union-Theater",
@@ -9815,7 +9816,7 @@
       ]
     },
     {
-      "id": "grp_00956",
+      "id": "grp_00957",
       "brand": "Unbekannt",
       "model": "WebCam NX Ultra",
       "canonical_name": "Unbekannt WebCam NX Ultra",
@@ -10137,7 +10138,7 @@
       ]
     },
     {
-      "id": "grp_00913",
+      "id": "grp_00951",
       "brand": "Unbekannt",
       "model": "fish doorbell",
       "canonical_name": "Unbekannt fish doorbell",
@@ -10358,7 +10359,7 @@
       ]
     },
     {
-      "id": "grp_00909",
+      "id": "grp_00912",
       "brand": "Unbekannt",
       "model": "web cam trevi fountain",
       "canonical_name": "Unbekannt web cam trevi fountain",
@@ -10383,7 +10384,7 @@
       ]
     },
     {
-      "id": "grp_01094",
+      "id": "grp_01093",
       "brand": "Unistellar",
       "model": "Q121189959",
       "canonical_name": "Unistellar Q121189959",
@@ -10408,7 +10409,7 @@
       ]
     },
     {
-      "id": "grp_01093",
+      "id": "grp_01092",
       "brand": "Unistellar",
       "model": "Q121189996",
       "canonical_name": "Unistellar Q121189996",
@@ -10482,7 +10483,7 @@
       ]
     },
     {
-      "id": "grp_01096",
+      "id": "grp_01095",
       "brand": "Withings",
       "model": "Home",
       "canonical_name": "Withings Home",
